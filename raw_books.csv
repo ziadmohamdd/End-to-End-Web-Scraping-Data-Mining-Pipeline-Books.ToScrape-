@@ -1,0 +1,801 @@
+title,price_raw,rating_word,rating,availability,genre,detail_url
+Little Dream,£2.43,Three,3,In stock ,Biography,https://books.toscrape.com/catalogue/little-dream_1/index.html
+Broken Land and Other Stories,£23.98,Four,4,In Stock,Young Adult,https://books.toscrape.com/catalogue/broken-land-and-other-stories_2/index.html
+Golden Light,£2.35,Three,3,Out of stock,Sequential Art,https://books.toscrape.com/catalogue/golden-light_3/index.html
+Day Mountain at War,£1.97,Three,3,Out Of Stock,Health,https://books.toscrape.com/catalogue/day-mountain-at-war_4/index.html
+Day Desert and the Sea,£4.74,Three,3,In stock ,Horror,https://books.toscrape.com/catalogue/day-desert-and-the-sea_5/index.html
+Silent Bridge,£5.54,Four,4,Out of stock,Philosophy,https://books.toscrape.com/catalogue/silent-bridge_6/index.html
+Dark Garden in Bloom,£33.29,Three,3,In stock,Parenting,https://books.toscrape.com/catalogue/dark-garden-in-bloom_7/index.html
+Old Son Under Glass,£16.82,Three,3,In stock ,Self Help,https://books.toscrape.com/catalogue/old-son-under-glass_8/index.html
+Dark Ghost,£35.29,Four,4,In stock,Classics,https://books.toscrape.com/catalogue/dark-ghost_9/index.html
+Last Path Beyond the Veil,£25.01,Five,5,Out of stock,Mystery,https://books.toscrape.com/catalogue/last-path-beyond-the-veil_10/index.html
+New Mirror,£57.96,Three,3,In stock,Sequential Art,https://books.toscrape.com/catalogue/new-mirror_11/index.html
+Bright Echo,£24.72,Five,5,In Stock,Childrens,https://books.toscrape.com/catalogue/bright-echo_12/index.html
+Strange Door,£53.88,Four,4,In stock,Health,https://books.toscrape.com/catalogue/strange-door_13/index.html
+Wild Tower,Â£8.75,Two,2,In Stock,Childrens,https://books.toscrape.com/catalogue/wild-tower_14/index.html
+A Heart,£29.47,Three,3,In stock,Childrens,https://books.toscrape.com/catalogue/a-heart_15/index.html
+Last Sky and the Sea,£28.07,Four,4,In Stock,Thriller,https://books.toscrape.com/catalogue/last-sky-and-the-sea_16/index.html
+Hidden Mirror in Winter,£36.88,Three,3,In stock,Thriller,https://books.toscrape.com/catalogue/hidden-mirror-in-winter_17/index.html
+The Mountain Between Worlds,Â£57.56,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/the-mountain-between-worlds_18/index.html
+Blue Son and Other Stories,£5.15,Four,4,In stock,Psychology,https://books.toscrape.com/catalogue/blue-son-and-other-stories_19/index.html
+Old Clock of Lost Souls,£36.71,Two,2,In stock,Horror,https://books.toscrape.com/catalogue/old-clock-of-lost-souls_20/index.html
+Old House in the Dark,£40.11,Four,4,In stock,Psychology,https://books.toscrape.com/catalogue/old-house-in-the-dark_21/index.html
+Red River,£19.26,Five,5,Out of stock,Food And Drink,https://books.toscrape.com/catalogue/red-river_22/index.html
+Silent Tower of Shadows,£28.36,Five,5,In stock,Food And Drink,https://books.toscrape.com/catalogue/silent-tower-of-shadows_23/index.html
+Last Fire,£27.68,Four,4,Out of stock,Travel,https://books.toscrape.com/catalogue/last-fire_24/index.html
+First Desert,£29.82,Five,5,In stock,Business,https://books.toscrape.com/catalogue/first-desert_25/index.html
+Lost Gate,£2.78,Four,4,In Stock,Self Help,https://books.toscrape.com/catalogue/lost-gate_26/index.html
+Hidden Forest and the Sea,£53.74,Four,4,In stock,Sequential Art,https://books.toscrape.com/catalogue/hidden-forest-and-the-sea_27/index.html
+First City,£10.38,Five,5,In stock,Business,https://books.toscrape.com/catalogue/first-city_28/index.html
+A Clock,£12.49,Five,5, In stock,Science,https://books.toscrape.com/catalogue/a-clock_29/index.html
+Dark Desert,£33.78,Three,3,In stock,Sport,https://books.toscrape.com/catalogue/dark-desert_30/index.html
+Dark Desert,£33.78,Three,3,In stock,Sport,https://books.toscrape.com/catalogue/dark-desert_30/index.html
+Bright Gate of the Ages,£50.58,Four,4,Out of stock,Self Help,https://books.toscrape.com/catalogue/bright-gate-of-the-ages_32/index.html
+Red King and Other Stories,£29.96,Three,3,In stock,Romance,https://books.toscrape.com/catalogue/red-king-and-other-stories_33/index.html
+Hidden Son at War,£10.46,Three,3,Out Of Stock,Philosophy,https://books.toscrape.com/catalogue/hidden-son-at-war_34/index.html
+Blue Land at War,£21.21,Two,2,In stock,Business,https://books.toscrape.com/catalogue/blue-land-at-war_35/index.html
+Frozen River in Bloom,£6.6,Four,4,Out of stock,Young Adult,https://books.toscrape.com/catalogue/frozen-river-in-bloom_36/index.html
+Frozen Son,£19.98,Five,5,Out of stock,Nonfiction,https://books.toscrape.com/catalogue/frozen-son_37/index.html
+New Voice Beyond the Veil,£33.14,Five,5,Out of stock,Food And Drink,https://books.toscrape.com/catalogue/new-voice-beyond-the-veil_38/index.html
+Ancient Desert of Lost Souls,£2.08,Four,4,In stock,Music,https://books.toscrape.com/catalogue/ancient-desert-of-lost-souls_39/index.html
+Broken Ghost of the Ages,£7.52,Four,4,In stock,Science Fiction,https://books.toscrape.com/catalogue/broken-ghost-of-the-ages_40/index.html
+The Star,£6.46,Five,5,In stock,Mystery,https://books.toscrape.com/catalogue/the-star_41/index.html
+Broken World,£10.36,Four,4,Out of stock,Thriller,https://books.toscrape.com/catalogue/broken-world_42/index.html
+Strange City in Bloom,£7.0,Four,4,In stock,Humor,https://books.toscrape.com/catalogue/strange-city-in-bloom_43/index.html
+Red Ghost,£29.98,Four,4,In stock,Science,https://books.toscrape.com/catalogue/red-ghost_44/index.html
+A City of the Ages,£2.77,One,1,In stock,Science,https://books.toscrape.com/catalogue/a-city-of-the-ages_45/index.html
+Silent Dream at Dawn,£5.37,Two,2,In stock,Travel,https://books.toscrape.com/catalogue/silent-dream-at-dawn_46/index.html
+Burning Forest,£54.91,Three,3,In stock,Sequential Art,https://books.toscrape.com/catalogue/burning-forest_47/index.html
+Little Heart,£14.45,Five,5,In Stock,Thriller,https://books.toscrape.com/catalogue/little-heart_48/index.html
+Little Desert and Other Stories,£11.23,Four,4,Out of stock,Sequential Art,https://books.toscrape.com/catalogue/little-desert-and-other-stories_49/index.html
+Broken Bridge Under Glass,£19.24,One,1,Out of stock,Business,https://books.toscrape.com/catalogue/broken-bridge-under-glass_50/index.html
+The Island of Truth,£52.27,Four,4,In Stock,Childrens,https://books.toscrape.com/catalogue/the-island-of-truth_51/index.html
+Old Mind of Lost Souls,£29.06,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/old-mind-of-lost-souls_52/index.html
+Strange Window,£48.12,Four,4,In stock,Crime,https://books.toscrape.com/catalogue/strange-window_53/index.html
+The Gate,£17.53,Five,5,Out of stock,Historical Fiction,https://books.toscrape.com/catalogue/the-gate_54/index.html
+Long Heart,£16.31,Three,3, In stock,Historical Fiction,https://books.toscrape.com/catalogue/long-heart_55/index.html
+Blue Mountain at Midnight,£40.64,Five,5,In stock,Art,https://books.toscrape.com/catalogue/blue-mountain-at-midnight_56/index.html
+Blue Star at War,£20.29,Two,2,In stock ,Crime,https://books.toscrape.com/catalogue/blue-star-at-war_57/index.html
+Burning Clock,£13.03,Three,3,In stock,Childrens,https://books.toscrape.com/catalogue/burning-clock_58/index.html
+Bright Mirror and Other Stories,£36.79,Four,4,In Stock,Childrens,https://books.toscrape.com/catalogue/bright-mirror-and-other-stories_59/index.html
+Last Bridge Under Glass,£15.8,Four,4,In stock,Biography,https://books.toscrape.com/catalogue/last-bridge-under-glass_60/index.html
+Ancient Star of Destiny,£1.56,Four,4, In stock,Sequential Art,https://books.toscrape.com/catalogue/ancient-star-of-destiny_61/index.html
+Old Son of the North,£5.49,Four,4,In stock,Science Fiction,https://books.toscrape.com/catalogue/old-son-of-the-north_62/index.html
+Day Fire,£14.58,Three,3,Out Of Stock,Science Fiction,https://books.toscrape.com/catalogue/day-fire_63/index.html
+First Garden,£16.03,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/first-garden_64/index.html
+The Forest of Shadows,£4.15,One,1,Out of stock,Art,https://books.toscrape.com/catalogue/the-forest-of-shadows_65/index.html
+Burning Path of Forgotten Times,£26.03,Five,5,In stock,Thriller,https://books.toscrape.com/catalogue/burning-path-of-forgotten-times_66/index.html
+Golden Queen,£20.97,Four,4,In stock,Nonfiction,https://books.toscrape.com/catalogue/golden-queen_67/index.html
+Night Heart and Other Stories,£3.64,Four,4,In stock,Poetry,https://books.toscrape.com/catalogue/night-heart-and-other-stories_68/index.html
+Hollow Clock Under Glass,£18.04,Five,5,Out Of Stock,Poetry,https://books.toscrape.com/catalogue/hollow-clock-under-glass_69/index.html
+Glass Tower,£13.19,One,1,In Stock,Classics,https://books.toscrape.com/catalogue/glass-tower_70/index.html
+Day Mountain and Other Stories,£47.2,Five,5,In stock,Poetry,https://books.toscrape.com/catalogue/day-mountain-and-other-stories_71/index.html
+Broken Mountain at Midnight,£28.88,Four,4,In Stock,Sequential Art,https://books.toscrape.com/catalogue/broken-mountain-at-midnight_72/index.html
+Lost Forest in Bloom,£2.11,Five,5,In stock,Psychology,https://books.toscrape.com/catalogue/lost-forest-in-bloom_73/index.html
+Long Ocean of Destiny,£8.65,Four,4,Out Of Stock,Nonfiction,https://books.toscrape.com/catalogue/long-ocean-of-destiny_74/index.html
+The Island of Truth,£52.27,Four,4,In Stock,Childrens,https://books.toscrape.com/catalogue/the-island-of-truth_51/index.html
+Golden Road of Lies,£54.39,Four,4,In stock,Food And Drink,https://books.toscrape.com/catalogue/golden-road-of-lies_76/index.html
+Frozen Shadow of Lies,£6.11,Five,5,In stock,Travel,https://books.toscrape.com/catalogue/frozen-shadow-of-lies_77/index.html
+Bright Gate and the Sea,£3.3,Four,4,Out Of Stock,Sport,https://books.toscrape.com/catalogue/bright-gate-and-the-sea_78/index.html
+Bright Dream of Truth,£10.47,Five,5,Out of stock,Romance,https://books.toscrape.com/catalogue/bright-dream-of-truth_79/index.html
+Day Road,£26.69,Four,4,In stock,,https://books.toscrape.com/catalogue/day-road_80/index.html
+Strange Voice Between Worlds,£42.55,Two,2,Out of stock,Philosophy,https://books.toscrape.com/catalogue/strange-voice-between-worlds_81/index.html
+Last Forest in Winter,£33.92,Four,4,In stock,Poetry,https://books.toscrape.com/catalogue/last-forest-in-winter_82/index.html
+Secret Queen of Forgotten Times,£7.23,Four,4,Out Of Stock,Historical Fiction,https://books.toscrape.com/catalogue/secret-queen-of-forgotten-times_83/index.html
+Little Soul,£12.87,Three,3,In stock ,,https://books.toscrape.com/catalogue/little-soul_84/index.html
+Bright Heart,£12.62,Five,5,Out of stock,Romance,https://books.toscrape.com/catalogue/bright-heart_85/index.html
+Bright Road,£37.75,Five,5,In stock,Romance,https://books.toscrape.com/catalogue/bright-road_86/index.html
+The Window,£24.52,Four,4,In stock,Romance,https://books.toscrape.com/catalogue/the-window_87/index.html
+A Island,£7.71,Five,5,In stock,Philosophy,https://books.toscrape.com/catalogue/a-island_88/index.html
+Dark Voice of Truth,£21.5,Three,3,In stock,Romance,https://books.toscrape.com/catalogue/dark-voice-of-truth_89/index.html
+Burning Dream and Other Stories,£13.43,Five,5,In stock,Crime,https://books.toscrape.com/catalogue/burning-dream-and-other-stories_90/index.html
+Red Ocean,£16.71,Four,4,In stock,Romance,https://books.toscrape.com/catalogue/red-ocean_91/index.html
+Strange Fire,£45.57,Four,4,In stock,Fantasy,https://books.toscrape.com/catalogue/strange-fire_92/index.html
+Wild Garden,£12.84,Three,3,In stock ,Music,https://books.toscrape.com/catalogue/wild-garden_93/index.html
+Blue Son and Other Stories,£5.15,Four,4,In stock,Psychology,https://books.toscrape.com/catalogue/blue-son-and-other-stories_19/index.html
+Old King,£11.45,Four,4,In stock,Crime,https://books.toscrape.com/catalogue/old-king_95/index.html
+Frozen Star of Lies,£20.44,Three,3,In stock,Romance,https://books.toscrape.com/catalogue/frozen-star-of-lies_96/index.html
+Last Soul of Shadows,£15.91,Four,4,In stock,Psychology,https://books.toscrape.com/catalogue/last-soul-of-shadows_97/index.html
+Lost Ocean,£22.6,One,1,Out of stock,Fantasy,https://books.toscrape.com/catalogue/lost-ocean_98/index.html
+Glass House Beyond the Veil,£29.19,Five,5,In stock,Science Fiction,https://books.toscrape.com/catalogue/glass-house-beyond-the-veil_99/index.html
+New Bridge and the Sea,£7.1,Four,4,Out of stock,Science Fiction,https://books.toscrape.com/catalogue/new-bridge-and-the-sea_100/index.html
+Frozen Door,£43.73,Two,2,Out of stock,Philosophy,https://books.toscrape.com/catalogue/frozen-door_101/index.html
+Hidden Window of Truth,£26.27,Five,5,Out of stock,Horror,https://books.toscrape.com/catalogue/hidden-window-of-truth_102/index.html
+Little Heart,£14.45,Five,5,In Stock,Thriller,https://books.toscrape.com/catalogue/little-heart_48/index.html
+Ancient Path,£9.32,Five,5,Out Of Stock,Health,https://books.toscrape.com/catalogue/ancient-path_104/index.html
+Bright Star and Stars,£1.87,Four,4,In stock,Food And Drink,https://books.toscrape.com/catalogue/bright-star-and-stars_105/index.html
+Silent House,£22.28,Five,5,In Stock,Classics,https://books.toscrape.com/catalogue/silent-house_106/index.html
+Last Fire of Shadows,£56.83,Four,4,In stock,Biography,https://books.toscrape.com/catalogue/last-fire-of-shadows_107/index.html
+Burning King,£6.27,Five,5, In stock,Parenting,https://books.toscrape.com/catalogue/burning-king_108/index.html
+Big Island,£6.08,Four,4,Out of stock,Psychology,https://books.toscrape.com/catalogue/big-island_109/index.html
+Lost Light,£29.77,Five,5,Out of stock,Health,https://books.toscrape.com/catalogue/lost-light_110/index.html
+Lost Door,£23.75,Five,5,In stock,Parenting,https://books.toscrape.com/catalogue/lost-door_111/index.html
+Hollow Tower,£31.7,Three,3,Out Of Stock,Childrens,https://books.toscrape.com/catalogue/hollow-tower_112/index.html
+Day Land at Dawn,£36.3,Three,3,Out of stock,Science,https://books.toscrape.com/catalogue/day-land-at-dawn_113/index.html
+Last Path,£23.75,Three,3,In stock,,https://books.toscrape.com/catalogue/last-path_114/index.html
+A King Between Worlds,£1.39,Five,5,In stock ,Poetry,https://books.toscrape.com/catalogue/a-king-between-worlds_115/index.html
+Blue Clock in Winter,£1.07,Four,4,Out of stock,Sequential Art,https://books.toscrape.com/catalogue/blue-clock-in-winter_116/index.html
+Wild Son,£4.34,Three,3,In stock,Travel,https://books.toscrape.com/catalogue/wild-son_117/index.html
+Broken Light,£6.83,Four,4,Out Of Stock,Mystery,https://books.toscrape.com/catalogue/broken-light_118/index.html
+Wild Land Under Glass,N/A,Four,4,In stock,Health,https://books.toscrape.com/catalogue/wild-land-under-glass_119/index.html
+Frozen Heart,£30.58,Four,4,In stock ,Self Help,https://books.toscrape.com/catalogue/frozen-heart_120/index.html
+Frozen Bridge,£1.59,One,1,Out Of Stock,Young Adult,https://books.toscrape.com/catalogue/frozen-bridge_121/index.html
+Frozen Mirror,£17.49,Five,5,In Stock,Health,https://books.toscrape.com/catalogue/frozen-mirror_122/index.html
+Silent World and the Sea,£16.58,Four,4,In stock,Nonfiction,https://books.toscrape.com/catalogue/silent-world-and-the-sea_123/index.html
+Big Path,£7.21,Four,4,Out of stock,Food And Drink,https://books.toscrape.com/catalogue/big-path_124/index.html
+Little Garden,£18.2,Four,4, In stock,Philosophy,https://books.toscrape.com/catalogue/little-garden_125/index.html
+Broken Mind,£7.3,One,1,In stock,Humor,https://books.toscrape.com/catalogue/broken-mind_126/index.html
+Red Desert,£8.25,One,1,In Stock,Fantasy,https://books.toscrape.com/catalogue/red-desert_127/index.html
+New Path of the North,£32.97,Two,2, In stock,Young Adult,https://books.toscrape.com/catalogue/new-path-of-the-north_128/index.html
+Night River of Shadows,£50.94,Five,5,In stock,Travel,https://books.toscrape.com/catalogue/night-river-of-shadows_129/index.html
+Bright World,£38.24,Four,4,In stock,Art,https://books.toscrape.com/catalogue/bright-world_130/index.html
+First Queen of Truth,£28.6,Five,5,In Stock,Romance,https://books.toscrape.com/catalogue/first-queen-of-truth_131/index.html
+Lost Son of Lies,£3.31,Two,2,In stock,Science,https://books.toscrape.com/catalogue/lost-son-of-lies_132/index.html
+Glass Mountain,£9.75,Five,5,In stock ,Philosophy,https://books.toscrape.com/catalogue/glass-mountain_133/index.html
+Silent Heart in Bloom,£1.64,Five,5, In stock,Historical Fiction,https://books.toscrape.com/catalogue/silent-heart-in-bloom_134/index.html
+Little City and Other Stories,£4.43,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/little-city-and-other-stories_135/index.html
+First Clock and Stars,£34.76,Two,2,In Stock,Food And Drink,https://books.toscrape.com/catalogue/first-clock-and-stars_136/index.html
+Broken Bridge,£5.06,Three,3,In stock,Classics,https://books.toscrape.com/catalogue/broken-bridge_137/index.html
+Red Star of the Ages,£32.58,Three,3,In stock,Sequential Art,https://books.toscrape.com/catalogue/red-star-of-the-ages_138/index.html
+Old Soul,£24.41,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/old-soul_139/index.html
+Frozen King,£20.77,Two,2,In stock,Poetry,https://books.toscrape.com/catalogue/frozen-king_140/index.html
+New Dream,£33.78,Three,3,In stock,Fantasy,https://books.toscrape.com/catalogue/new-dream_141/index.html
+Lost Heart of Lost Souls,£33.63,Two,2,In stock ,Classics,https://books.toscrape.com/catalogue/lost-heart-of-lost-souls_142/index.html
+Wild Land in Bloom,£5.64,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/wild-land-in-bloom_143/index.html
+Little City of Forgotten Times,£29.43,Five,5,In stock ,Philosophy,https://books.toscrape.com/catalogue/little-city-of-forgotten-times_144/index.html
+Lost Forest,£5.39,Two,2,In stock,Parenting,https://books.toscrape.com/catalogue/lost-forest_145/index.html
+Glass Garden of Lost Souls,£22.54,Four,4,In stock,Young Adult,https://books.toscrape.com/catalogue/glass-garden-of-lost-souls_146/index.html
+Glass Ocean of the Ages,£14.18,Three,3,In Stock,Childrens,https://books.toscrape.com/catalogue/glass-ocean-of-the-ages_147/index.html
+Secret Soul of Forgotten Times,£34.6,Two,2,Out of stock,Travel,https://books.toscrape.com/catalogue/secret-soul-of-forgotten-times_148/index.html
+Burning Mountain,£31.56,Four,4,In stock,Classics,https://books.toscrape.com/catalogue/burning-mountain_149/index.html
+Broken Forest,£2.4,Three,3, In stock,Sport,https://books.toscrape.com/catalogue/broken-forest_150/index.html
+Silent Queen of the North,£20.71,Four,4, In stock,Music,https://books.toscrape.com/catalogue/silent-queen-of-the-north_151/index.html
+Glass House at Dawn,£13.87,Five,5,In stock,Thriller,https://books.toscrape.com/catalogue/glass-house-at-dawn_152/index.html
+Blue House,£24.09,Four,4,Out of stock,Humor,https://books.toscrape.com/catalogue/blue-house_153/index.html
+Golden Mirror and Stars,£15.28,Four,4, In stock,Horror,https://books.toscrape.com/catalogue/golden-mirror-and-stars_154/index.html
+Little King of Lost Souls,£17.81,Two,2,In stock,Business,https://books.toscrape.com/catalogue/little-king-of-lost-souls_155/index.html
+Red Echo in Bloom,£4.31,Three,3,In stock,Mystery,https://books.toscrape.com/catalogue/red-echo-in-bloom_156/index.html
+Burning Echo of Shadows,£2.87,Four,4,In stock ,Self Help,https://books.toscrape.com/catalogue/burning-echo-of-shadows_157/index.html
+Secret Gate of the Ages,£37.05,Three,3,In stock,Sequential Art,https://books.toscrape.com/catalogue/secret-gate-of-the-ages_158/index.html
+Strange Land,£8.28,Two,2,In stock ,Art,https://books.toscrape.com/catalogue/strange-land_159/index.html
+Bright Garden of Lost Souls,£7.47,Four,4,In stock,Thriller,https://books.toscrape.com/catalogue/bright-garden-of-lost-souls_160/index.html
+Old River,£32.88,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/old-river_161/index.html
+Little Queen,£16.6,Four,4,In stock,Poetry,https://books.toscrape.com/catalogue/little-queen_162/index.html
+Strange King Between Worlds,£5.18,One,1,In stock,Science,https://books.toscrape.com/catalogue/strange-king-between-worlds_163/index.html
+Night Light,£10.24,Five,5,Out of stock,Crime,https://books.toscrape.com/catalogue/night-light_164/index.html
+New House of Lies,£4.28,Four,4,In stock,Childrens,https://books.toscrape.com/catalogue/new-house-of-lies_165/index.html
+Ancient Star,£32.53,Five,5,In stock,Food And Drink,https://books.toscrape.com/catalogue/ancient-star_166/index.html
+Old Window in the Dark,£51.78,Four,4,In stock,Art,https://books.toscrape.com/catalogue/old-window-in-the-dark_167/index.html
+Frozen Gate Between Worlds,£7.48,Five,5,In stock,Travel,https://books.toscrape.com/catalogue/frozen-gate-between-worlds_168/index.html
+Golden Garden,£29.49,Five,5, In stock,Science Fiction,https://books.toscrape.com/catalogue/golden-garden_169/index.html
+Hidden Fire,N/A,Five,5,Out Of Stock,Young Adult,https://books.toscrape.com/catalogue/hidden-fire_170/index.html
+Secret Forest of the Ages,£44.52,Five,5,In stock,Poetry,https://books.toscrape.com/catalogue/secret-forest-of-the-ages_171/index.html
+Last Clock and Stars,£8.88,Three,3,In stock,Young Adult,https://books.toscrape.com/catalogue/last-clock-and-stars_172/index.html
+First Path,£26.01,Three,3,In Stock,Business,https://books.toscrape.com/catalogue/first-path_173/index.html
+Hollow World and the Sea,£32.79,Two,2,In stock,Horror,https://books.toscrape.com/catalogue/hollow-world-and-the-sea_174/index.html
+Ancient Garden in the Dark,N/A,Five,5,In stock,Romance,https://books.toscrape.com/catalogue/ancient-garden-in-the-dark_175/index.html
+New Clock of Destiny,£1.23,Four,4,In stock,Mystery,https://books.toscrape.com/catalogue/new-clock-of-destiny_176/index.html
+First Window,£9.68,Four,4,In Stock,Fantasy,https://books.toscrape.com/catalogue/first-window_177/index.html
+Long Star,£51.34,Three,3,In stock,Parenting,https://books.toscrape.com/catalogue/long-star_178/index.html
+A Road of Truth,£34.55,Five,5,Out of stock,Music,https://books.toscrape.com/catalogue/a-road-of-truth_179/index.html
+The Gate,£17.53,Five,5,Out of stock,Historical Fiction,https://books.toscrape.com/catalogue/the-gate_54/index.html
+Old Light Under Glass,£31.99,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/old-light-under-glass_181/index.html
+Burning Mountain and the Sea,£2.06,Two,2,In stock ,Historical Fiction,https://books.toscrape.com/catalogue/burning-mountain-and-the-sea_182/index.html
+Little Desert Beyond the Veil,£18.71,Three,3,In Stock,Music,https://books.toscrape.com/catalogue/little-desert-beyond-the-veil_183/index.html
+Dark Mountain,Â£21.33,Four,4,In stock,Poetry,https://books.toscrape.com/catalogue/dark-mountain_184/index.html
+Lost Mountain,£16.79,Four,4,In Stock,,https://books.toscrape.com/catalogue/lost-mountain_185/index.html
+First Ghost and Other Stories,£6.33,Four,4,In stock,Childrens,https://books.toscrape.com/catalogue/first-ghost-and-other-stories_186/index.html
+First Echo of Truth,£9.75,Three,3,In stock,Self Help,https://books.toscrape.com/catalogue/first-echo-of-truth_187/index.html
+Red Ghost and Stars,£59.36,Three,3,Out of stock,Classics,https://books.toscrape.com/catalogue/red-ghost-and-stars_188/index.html
+Day Voice,£43.15,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/day-voice_189/index.html
+Strange Window and Other Stories,£23.77,Five,5,Out of stock,Mystery,https://books.toscrape.com/catalogue/strange-window-and-other-stories_190/index.html
+Secret Shadow Between Worlds,£36.85,Four,4,In stock,Biography,https://books.toscrape.com/catalogue/secret-shadow-between-worlds_191/index.html
+Burning Queen and the Sea,£16.7,Five,5,In stock,Parenting,https://books.toscrape.com/catalogue/burning-queen-and-the-sea_192/index.html
+Little King and Stars,£4.62,Four,4,In stock ,Nonfiction,https://books.toscrape.com/catalogue/little-king-and-stars_193/index.html
+Day Bridge in Bloom,£1.34,Four,4,Out Of Stock,Parenting,https://books.toscrape.com/catalogue/day-bridge-in-bloom_194/index.html
+Lost Soul,£16.95,Five,5,In stock,Classics,https://books.toscrape.com/catalogue/lost-soul_195/index.html
+The Heart at Dawn,£3.24,Three,3,In stock,Crime,https://books.toscrape.com/catalogue/the-heart-at-dawn_196/index.html
+Little Son,£9.29,Four,4,In stock,Crime,https://books.toscrape.com/catalogue/little-son_197/index.html
+Dark Star,£3.76,Four,4,In stock,Health,https://books.toscrape.com/catalogue/dark-star_198/index.html
+Day King and the Sea,£52.65,Five,5,In stock,Self Help,https://books.toscrape.com/catalogue/day-king-and-the-sea_199/index.html
+Blue Dream,£9.35,Two,2,In stock,Parenting,https://books.toscrape.com/catalogue/blue-dream_200/index.html
+Silent Fire,£7.31,Two,2,In stock,Travel,https://books.toscrape.com/catalogue/silent-fire_201/index.html
+Burning Clock,£13.03,Three,3,In stock,Childrens,https://books.toscrape.com/catalogue/burning-clock_58/index.html
+Strange Path,£25.22,Four,4,In stock,Classics,https://books.toscrape.com/catalogue/strange-path_203/index.html
+Night Heart and Other Stories,£3.64,Four,4,In stock,Poetry,https://books.toscrape.com/catalogue/night-heart-and-other-stories_68/index.html
+Night Mountain at Midnight,£11.33,Five,5,In stock ,Sequential Art,https://books.toscrape.com/catalogue/night-mountain-at-midnight_205/index.html
+Bright Garden of Lies,£8.54,Three,3,In stock,Humor,https://books.toscrape.com/catalogue/bright-garden-of-lies_206/index.html
+Big Sky,£56.68,Five,5,In stock,Sequential Art,https://books.toscrape.com/catalogue/big-sky_207/index.html
+Frozen King in Bloom,£7.33,Three,3,In stock,Philosophy,https://books.toscrape.com/catalogue/frozen-king-in-bloom_208/index.html
+Night Bridge and Stars,£29.62,One,1,In stock,Humor,https://books.toscrape.com/catalogue/night-bridge-and-stars_209/index.html
+Hidden Son of the North,£8.66,Three,3,In Stock,Biography,https://books.toscrape.com/catalogue/hidden-son-of-the-north_210/index.html
+A Sky Beyond the Veil,£15.01,Two,2, In stock,Mystery,https://books.toscrape.com/catalogue/a-sky-beyond-the-veil_211/index.html
+Silent Desert,£13.65,Three,3,In stock,Self Help,https://books.toscrape.com/catalogue/silent-desert_212/index.html
+Little Mountain of Destiny,Â£4.17,Four,4, In stock,Young Adult,https://books.toscrape.com/catalogue/little-mountain-of-destiny_213/index.html
+First Shadow Between Worlds,£22.35,Two,2,Out of stock,Poetry,https://books.toscrape.com/catalogue/first-shadow-between-worlds_214/index.html
+Big Light,£29.45,One,1,In stock,Humor,https://books.toscrape.com/catalogue/big-light_215/index.html
+Dark Sky,£14.49,Four,4,In stock,Fantasy,https://books.toscrape.com/catalogue/dark-sky_216/index.html
+New Path of Destiny,£27.14,Five,5,In stock ,Health,https://books.toscrape.com/catalogue/new-path-of-destiny_217/index.html
+Broken World of Truth,£6.06,Five,5,Out of stock,Sport,https://books.toscrape.com/catalogue/broken-world-of-truth_218/index.html
+Silent Clock of Truth,£4.02,Four,4,In stock,Mystery,https://books.toscrape.com/catalogue/silent-clock-of-truth_219/index.html
+Frozen Queen Under Glass,£16.67,Four,4,Out Of Stock,Science Fiction,https://books.toscrape.com/catalogue/frozen-queen-under-glass_220/index.html
+First Forest,£9.57,Five,5, In stock,,https://books.toscrape.com/catalogue/first-forest_221/index.html
+Lost Road,£18.34,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/lost-road_222/index.html
+The Heart of Forgotten Times,£16.54,Two,2,In stock,Sport,https://books.toscrape.com/catalogue/the-heart-of-forgotten-times_223/index.html
+Golden Sky at Midnight,N/A,Four,4,In stock,Childrens,https://books.toscrape.com/catalogue/golden-sky-at-midnight_224/index.html
+Glass House in the Dark,£11.08,Three,3,In stock,Childrens,https://books.toscrape.com/catalogue/glass-house-in-the-dark_225/index.html
+Silent Storm of Lies,£31.9,Two,2,In stock,Poetry,https://books.toscrape.com/catalogue/silent-storm-of-lies_226/index.html
+Old Soul,£24.41,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/old-soul_139/index.html
+Night Road of Destiny,£17.08,Four,4,In stock,Sequential Art,https://books.toscrape.com/catalogue/night-road-of-destiny_228/index.html
+Burning Desert,£22.45,Five,5,In stock,Childrens,https://books.toscrape.com/catalogue/burning-desert_229/index.html
+Big Shadow,£31.64,Five,5,In stock,Biography,https://books.toscrape.com/catalogue/big-shadow_230/index.html
+Frozen Sky,£2.69,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/frozen-sky_231/index.html
+Dark Door of Shadows,£32.13,Four,4,Out Of Stock,Science,https://books.toscrape.com/catalogue/dark-door-of-shadows_232/index.html
+Blue Ocean at Dawn,£26.0,Five,5,In Stock,Mystery,https://books.toscrape.com/catalogue/blue-ocean-at-dawn_233/index.html
+Frozen Storm,£37.1,Four,4,In stock,Science,https://books.toscrape.com/catalogue/frozen-storm_234/index.html
+Little Tower of Truth,£1.6,Five,5,In stock ,Health,https://books.toscrape.com/catalogue/little-tower-of-truth_235/index.html
+The Ghost at Dawn,£4.92,Three,3,In stock ,Self Help,https://books.toscrape.com/catalogue/the-ghost-at-dawn_236/index.html
+First Fire of Truth,£10.0,Three,3,Out Of Stock,,https://books.toscrape.com/catalogue/first-fire-of-truth_237/index.html
+Day Soul of the North,£18.6,Five,5,Out of stock,Self Help,https://books.toscrape.com/catalogue/day-soul-of-the-north_238/index.html
+Secret Island,£28.14,Five,5,Out of stock,Humor,https://books.toscrape.com/catalogue/secret-island_239/index.html
+Broken Star Under Glass,£19.73,Five,5,In stock,Self Help,https://books.toscrape.com/catalogue/broken-star-under-glass_240/index.html
+Night Star in Bloom,£48.55,Five,5,In stock,,https://books.toscrape.com/catalogue/night-star-in-bloom_241/index.html
+Silent Queen of the North,£20.71,Four,4, In stock,Music,https://books.toscrape.com/catalogue/silent-queen-of-the-north_151/index.html
+Burning Light of Lost Souls,£10.86,Three,3,In stock,Health,https://books.toscrape.com/catalogue/burning-light-of-lost-souls_243/index.html
+Hollow Son of the North,£32.79,Three,3, In stock,Philosophy,https://books.toscrape.com/catalogue/hollow-son-of-the-north_244/index.html
+Hollow Path,£32.02,One,1,In stock,Crime,https://books.toscrape.com/catalogue/hollow-path_245/index.html
+New Storm at Midnight,£34.65,Two,2,In stock,Music,https://books.toscrape.com/catalogue/new-storm-at-midnight_246/index.html
+Red Tower,Â£4.59,Three,3,In stock,Young Adult,https://books.toscrape.com/catalogue/red-tower_247/index.html
+First World and the Sea,£49.45,Three,3,In stock,Art,https://books.toscrape.com/catalogue/first-world-and-the-sea_248/index.html
+The Voice,,Two,2,,,https://books.toscrape.com/catalogue/the-voice_249/index.html
+New Clock in the Dark,£17.03,Three,3, In stock,Philosophy,https://books.toscrape.com/catalogue/new-clock-in-the-dark_250/index.html
+Golden Path,£38.84,One,1,In stock,Fantasy,https://books.toscrape.com/catalogue/golden-path_251/index.html
+Hidden Sky,£17.31,Four,4,Out of stock,Horror,https://books.toscrape.com/catalogue/hidden-sky_252/index.html
+Day Window,£4.69,Three,3,In stock,Poetry,https://books.toscrape.com/catalogue/day-window_253/index.html
+Night Gate in Bloom,£45.47,Four,4,In stock,Childrens,https://books.toscrape.com/catalogue/night-gate-in-bloom_254/index.html
+Dark King of Lies,£34.66,Four,4,In stock,Sport,https://books.toscrape.com/catalogue/dark-king-of-lies_255/index.html
+Hidden Mirror,£31.45,Two,2,In stock,Thriller,https://books.toscrape.com/catalogue/hidden-mirror_256/index.html
+Dark Ghost and Other Stories,£35.31,Five,5,In Stock,Business,https://books.toscrape.com/catalogue/dark-ghost-and-other-stories_257/index.html
+Old Sky in Bloom,£8.5,Two,2,In stock,Sequential Art,https://books.toscrape.com/catalogue/old-sky-in-bloom_258/index.html
+A Window,£22.92,Four,4,In stock,Romance,https://books.toscrape.com/catalogue/a-window_259/index.html
+Night City,£7.88,Three,3,Out of stock,Nonfiction,https://books.toscrape.com/catalogue/night-city_260/index.html
+Long Voice,£7.18,Four,4,In stock,Thriller,https://books.toscrape.com/catalogue/long-voice_261/index.html
+A Land of Truth,£11.93,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/a-land-of-truth_262/index.html
+Secret Shadow Between Worlds,£36.85,Four,4,In stock,Biography,https://books.toscrape.com/catalogue/secret-shadow-between-worlds_191/index.html
+Lost Gate,£2.78,Four,4,In Stock,Self Help,https://books.toscrape.com/catalogue/lost-gate_26/index.html
+Silent Star of the Ages,£3.89,Three,3,Out of stock,Health,https://books.toscrape.com/catalogue/silent-star-of-the-ages_265/index.html
+Secret Shadow at War,£12.27,One,1,In stock ,Nonfiction,https://books.toscrape.com/catalogue/secret-shadow-at-war_266/index.html
+Night Bridge,N/A,Three,3,Out Of Stock,Classics,https://books.toscrape.com/catalogue/night-bridge_267/index.html
+New Path,£4.87,Four,4, In stock,Fantasy,https://books.toscrape.com/catalogue/new-path_268/index.html
+Hidden Light Between Worlds,£28.21,Five,5, In stock,Historical Fiction,https://books.toscrape.com/catalogue/hidden-light-between-worlds_269/index.html
+First King,£43.58,Four,4,In stock ,Historical Fiction,https://books.toscrape.com/catalogue/first-king_270/index.html
+Night Land,£16.95,Five,5,Out of stock,Horror,https://books.toscrape.com/catalogue/night-land_271/index.html
+Big Heart Between Worlds,£32.74,Three,3,In stock,Self Help,https://books.toscrape.com/catalogue/big-heart-between-worlds_272/index.html
+Little River of the Ages,£23.26,Two,2,Out Of Stock,Sport,https://books.toscrape.com/catalogue/little-river-of-the-ages_273/index.html
+Long Light,£5.66,Three,3,In stock,Parenting,https://books.toscrape.com/catalogue/long-light_274/index.html
+Long Light,£5.66,Three,3,In stock,Parenting,https://books.toscrape.com/catalogue/long-light_274/index.html
+Hidden Mind and Stars,£10.47,Five,5, In stock,Sequential Art,https://books.toscrape.com/catalogue/hidden-mind-and-stars_276/index.html
+Dark House,£23.67,Four,4,Out Of Stock,Travel,https://books.toscrape.com/catalogue/dark-house_277/index.html
+Silent King,£11.28,Four,4,In stock,Childrens,https://books.toscrape.com/catalogue/silent-king_278/index.html
+Little Ocean at War,£2.51,Four,4,In stock,Historical Fiction,https://books.toscrape.com/catalogue/little-ocean-at-war_279/index.html
+Golden Clock of the Ages,£6.89,Four,4,In stock ,Parenting,https://books.toscrape.com/catalogue/golden-clock-of-the-ages_280/index.html
+Last Land at Midnight,£3.78,Two,2,In stock,Travel,https://books.toscrape.com/catalogue/last-land-at-midnight_281/index.html
+Blue Door,N/A,Five,5,In stock,Music,https://books.toscrape.com/catalogue/blue-door_282/index.html
+Dark Land,£4.24,Two,2,In stock,Crime,https://books.toscrape.com/catalogue/dark-land_283/index.html
+A Path,£30.16,Three,3, In stock,Psychology,https://books.toscrape.com/catalogue/a-path_284/index.html
+Long Desert of Truth,£6.61,Five,5,In stock,Self Help,https://books.toscrape.com/catalogue/long-desert-of-truth_285/index.html
+Little Door,£37.59,Four,4,In stock ,Parenting,https://books.toscrape.com/catalogue/little-door_286/index.html
+Frozen Soul in Winter,£6.76,Five,5,In stock,Music,https://books.toscrape.com/catalogue/frozen-soul-in-winter_287/index.html
+Frozen Star Between Worlds,£27.36,Five,5,In stock,Psychology,https://books.toscrape.com/catalogue/frozen-star-between-worlds_288/index.html
+Lost Fire at War,£24.39,One,1,In Stock,Historical Fiction,https://books.toscrape.com/catalogue/lost-fire-at-war_289/index.html
+Golden Garden and Other Stories,£23.88,Three,3,In stock,Philosophy,https://books.toscrape.com/catalogue/golden-garden-and-other-stories_290/index.html
+Hollow City,£54.79,One,1,Out of stock,Thriller,https://books.toscrape.com/catalogue/hollow-city_291/index.html
+Burning Mountain and the Sea,£2.06,Two,2,In stock ,Historical Fiction,https://books.toscrape.com/catalogue/burning-mountain-and-the-sea_182/index.html
+Ancient Path and the Sea,£31.44,Two,2,In stock,Parenting,https://books.toscrape.com/catalogue/ancient-path-and-the-sea_293/index.html
+Glass King,£23.29,Five,5,In stock ,Science,https://books.toscrape.com/catalogue/glass-king_294/index.html
+Big Land,£23.66,One,1,In Stock,Music,https://books.toscrape.com/catalogue/big-land_295/index.html
+Silent Shadow,£22.69,Four,4,In Stock,Psychology,https://books.toscrape.com/catalogue/silent-shadow_296/index.html
+Blue Tower in Winter,£31.86,Four,4,In Stock,Thriller,https://books.toscrape.com/catalogue/blue-tower-in-winter_297/index.html
+Hidden Path in Winter,£28.89,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/hidden-path-in-winter_298/index.html
+Big Queen and Other Stories,£1.18,Five,5,In stock,Travel,https://books.toscrape.com/catalogue/big-queen-and-other-stories_299/index.html
+Bright Door of Forgotten Times,£30.07,Five,5,In stock,Romance,https://books.toscrape.com/catalogue/bright-door-of-forgotten-times_300/index.html
+Glass Storm and Other Stories,£42.19,Three,3,In stock,Poetry,https://books.toscrape.com/catalogue/glass-storm-and-other-stories_301/index.html
+Red Fire,£56.75,Three,3,In Stock,Crime,https://books.toscrape.com/catalogue/red-fire_302/index.html
+Strange Mirror of the Ages,£34.25,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/strange-mirror-of-the-ages_303/index.html
+Silent Ocean,£3.15,Four,4,Out of stock,Classics,https://books.toscrape.com/catalogue/silent-ocean_304/index.html
+Secret Star of Truth,£48.02,Four,4,In stock,Nonfiction,https://books.toscrape.com/catalogue/secret-star-of-truth_305/index.html
+Hidden Heart,£34.93,Three,3,In stock,Travel,https://books.toscrape.com/catalogue/hidden-heart_306/index.html
+Little Forest and Stars,£25.8,Five,5,Out of stock,Poetry,https://books.toscrape.com/catalogue/little-forest-and-stars_307/index.html
+Long World,£39.18,Three,3,In stock,Philosophy,https://books.toscrape.com/catalogue/long-world_308/index.html
+Frozen Garden in the Dark,£34.52,Two,2,Out of stock,Science,https://books.toscrape.com/catalogue/frozen-garden-in-the-dark_309/index.html
+Ancient Star of Destiny,,Four,4,,,https://books.toscrape.com/catalogue/ancient-star-of-destiny_61/index.html
+Strange Road at War,£16.45,Five,5,In Stock,Science Fiction,https://books.toscrape.com/catalogue/strange-road-at-war_311/index.html
+Frozen Tower,£17.73,Four,4,In stock,Science,https://books.toscrape.com/catalogue/frozen-tower_312/index.html
+Big Mind of Destiny,£1.58,Five,5,In stock,Art,https://books.toscrape.com/catalogue/big-mind-of-destiny_313/index.html
+Hollow Soul,£3.58,Five,5,In stock,Philosophy,https://books.toscrape.com/catalogue/hollow-soul_314/index.html
+A Fire and Other Stories,£2.37,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/a-fire-and-other-stories_315/index.html
+Last Path of the Ages,£10.23,Four,4,In stock ,Business,https://books.toscrape.com/catalogue/last-path-of-the-ages_316/index.html
+Silent Road,£31.8,Three,3,Out of stock,Nonfiction,https://books.toscrape.com/catalogue/silent-road_317/index.html
+Blue World at Dawn,£38.5,Four,4,Out of stock,Philosophy,https://books.toscrape.com/catalogue/blue-world-at-dawn_318/index.html
+The Land in Bloom,£48.79,Four,4,In stock,Humor,https://books.toscrape.com/catalogue/the-land-in-bloom_319/index.html
+Broken Path,£8.03,Four,4,Out of stock,Sport,https://books.toscrape.com/catalogue/broken-path_320/index.html
+Wild Shadow at Dawn,£53.4,Five,5,In stock,Humor,https://books.toscrape.com/catalogue/wild-shadow-at-dawn_321/index.html
+Night Storm,£33.36,Four,4,In stock ,Young Adult,https://books.toscrape.com/catalogue/night-storm_322/index.html
+Little Desert of Forgotten Times,£10.15,Four,4,Out of stock,Humor,https://books.toscrape.com/catalogue/little-desert-of-forgotten-times_323/index.html
+Broken Island and the Sea,£32.64,Five,5,In stock,Music,https://books.toscrape.com/catalogue/broken-island-and-the-sea_324/index.html
+Silent Mind at Midnight,£24.63,Three,3,In stock,,https://books.toscrape.com/catalogue/silent-mind-at-midnight_325/index.html
+A Shadow at Dawn,£9.01,Four,4,In stock,Romance,https://books.toscrape.com/catalogue/a-shadow-at-dawn_326/index.html
+Old City of Shadows,£24.63,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/old-city-of-shadows_327/index.html
+New Land,£16.38,Four,4,In stock,Crime,https://books.toscrape.com/catalogue/new-land_328/index.html
+Big Queen at War,£32.56,Three,3,In stock,Fantasy,https://books.toscrape.com/catalogue/big-queen-at-war_329/index.html
+Strange Road in the Dark,£23.58,Four,4,In Stock,Sport,https://books.toscrape.com/catalogue/strange-road-in-the-dark_330/index.html
+Day Mountain at War,£1.97,Three,3,Out Of Stock,Health,https://books.toscrape.com/catalogue/day-mountain-at-war_4/index.html
+Old Island,£12.26,Three,3,In stock,Mystery,https://books.toscrape.com/catalogue/old-island_332/index.html
+Strange Son at War,£3.85,Five,5,In stock,Biography,https://books.toscrape.com/catalogue/strange-son-at-war_333/index.html
+Blue Star,£13.09,Three,3,In Stock,Parenting,https://books.toscrape.com/catalogue/blue-star_334/index.html
+Wild King and Other Stories,N/A,Four,4,In stock,Food And Drink,https://books.toscrape.com/catalogue/wild-king-and-other-stories_335/index.html
+Dark Ocean,£45.02,Four,4,Out Of Stock,Science Fiction,https://books.toscrape.com/catalogue/dark-ocean_336/index.html
+Silent World of the Ages,£15.67,Four,4,In stock,Health,https://books.toscrape.com/catalogue/silent-world-of-the-ages_337/index.html
+Broken Road of Truth,£6.53,Five,5,In Stock,Biography,https://books.toscrape.com/catalogue/broken-road-of-truth_338/index.html
+Blue Fire and the Sea,£9.49,Five,5,In stock ,Self Help,https://books.toscrape.com/catalogue/blue-fire-and-the-sea_339/index.html
+Blue Heart of Lost Souls,£28.88,Five,5,In Stock,Biography,https://books.toscrape.com/catalogue/blue-heart-of-lost-souls_340/index.html
+Long Bridge of Destiny,£9.87,Two,2,In stock,Music,https://books.toscrape.com/catalogue/long-bridge-of-destiny_341/index.html
+Wild Gate,£6.59,Three,3,In stock ,Science,https://books.toscrape.com/catalogue/wild-gate_342/index.html
+Hidden Star,£18.99,Four,4,In stock,Crime,https://books.toscrape.com/catalogue/hidden-star_343/index.html
+New Soul,Â£14.38,Two,2,Out of stock,Fantasy,https://books.toscrape.com/catalogue/new-soul_344/index.html
+Night Voice in Bloom,£11.7,Three,3,In Stock,Health,https://books.toscrape.com/catalogue/night-voice-in-bloom_345/index.html
+Burning King,£6.27,Five,5, In stock,Parenting,https://books.toscrape.com/catalogue/burning-king_108/index.html
+Day Sky,£4.68,Five,5,In stock,Food And Drink,https://books.toscrape.com/catalogue/day-sky_347/index.html
+First Mind,£2.84,Three,3,In stock,Poetry,https://books.toscrape.com/catalogue/first-mind_348/index.html
+First Ghost,£12.28,Five,5,Out Of Stock,Nonfiction,https://books.toscrape.com/catalogue/first-ghost_349/index.html
+Hollow Voice of Shadows,£28.81,Four,4,In stock,Biography,https://books.toscrape.com/catalogue/hollow-voice-of-shadows_350/index.html
+Strange Fire of Forgotten Times,£13.14,One,1,In stock ,Self Help,https://books.toscrape.com/catalogue/strange-fire-of-forgotten-times_351/index.html
+Frozen Path,£16.57,Four,4,Out Of Stock,Psychology,https://books.toscrape.com/catalogue/frozen-path_352/index.html
+Red Queen in Bloom,£3.27,Five,5,In stock,Poetry,https://books.toscrape.com/catalogue/red-queen-in-bloom_353/index.html
+Golden Tower and the Sea,N/A,Four,4, In stock,Crime,https://books.toscrape.com/catalogue/golden-tower-and-the-sea_354/index.html
+Last Sky,£6.56,Four,4,In stock,Music,https://books.toscrape.com/catalogue/last-sky_355/index.html
+Day Echo,N/A,Three,3,Out of stock,Crime,https://books.toscrape.com/catalogue/day-echo_356/index.html
+Glass Gate and Other Stories,£26.82,Two,2,Out of stock,Classics,https://books.toscrape.com/catalogue/glass-gate-and-other-stories_357/index.html
+Strange Echo of the North,£5.31,Three,3,In stock,Art,https://books.toscrape.com/catalogue/strange-echo-of-the-north_358/index.html
+Strange Road of the North,£7.03,Four,4,In stock,Sequential Art,https://books.toscrape.com/catalogue/strange-road-of-the-north_359/index.html
+Strange Son,£40.51,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/strange-son_360/index.html
+Hollow Gate in the Dark,£5.05,Five,5,In stock,Young Adult,https://books.toscrape.com/catalogue/hollow-gate-in-the-dark_361/index.html
+Hollow Tower,£31.7,Three,3,Out Of Stock,Childrens,https://books.toscrape.com/catalogue/hollow-tower_112/index.html
+Red Queen,£10.76,Four,4,In Stock,Nonfiction,https://books.toscrape.com/catalogue/red-queen_363/index.html
+Day River at Dawn,N/A,Five,5,In Stock,Young Adult,https://books.toscrape.com/catalogue/day-river-at-dawn_364/index.html
+Broken House,£46.82,Five,5,In stock,Crime,https://books.toscrape.com/catalogue/broken-house_365/index.html
+Strange Island,£13.43,Four,4,In stock,Music,https://books.toscrape.com/catalogue/strange-island_366/index.html
+Silent Desert Under Glass,£28.82,Three,3,In Stock,Nonfiction,https://books.toscrape.com/catalogue/silent-desert-under-glass_367/index.html
+Big Heart of Lies,£8.51,Three,3,In stock,Historical Fiction,https://books.toscrape.com/catalogue/big-heart-of-lies_368/index.html
+Night Tower of Destiny,£15.79,Three,3,In stock,Parenting,https://books.toscrape.com/catalogue/night-tower-of-destiny_369/index.html
+Strange Soul,£48.86,Three,3,In stock,Classics,https://books.toscrape.com/catalogue/strange-soul_370/index.html
+The Land,£27.4,Five,5,Out Of Stock,Horror,https://books.toscrape.com/catalogue/the-land_371/index.html
+Big World in Winter,£5.51,Three,3,In stock,Food And Drink,https://books.toscrape.com/catalogue/big-world-in-winter_372/index.html
+A Mirror,£51.45,Two,2,In stock,Young Adult,https://books.toscrape.com/catalogue/a-mirror_373/index.html
+Dark Road of the Ages,£31.02,Four,4,Out of stock,Philosophy,https://books.toscrape.com/catalogue/dark-road-of-the-ages_374/index.html
+Burning Garden of Forgotten Times,£5.25,One,1,In stock,Sport,https://books.toscrape.com/catalogue/burning-garden-of-forgotten-times_375/index.html
+Hidden Mirror Between Worlds,£11.49,Four,4,In stock ,Humor,https://books.toscrape.com/catalogue/hidden-mirror-between-worlds_376/index.html
+Big Son at Dawn,£5.73,Three,3,In stock,Nonfiction,https://books.toscrape.com/catalogue/big-son-at-dawn_377/index.html
+Red Mind in the Dark,£19.28,Four,4,In stock,Science,https://books.toscrape.com/catalogue/red-mind-in-the-dark_378/index.html
+Day Road of Shadows,N/A,One,1,In stock,Food And Drink,https://books.toscrape.com/catalogue/day-road-of-shadows_379/index.html
+Burning Desert of Lost Souls,£24.21,Four,4,Out of stock,Art,https://books.toscrape.com/catalogue/burning-desert-of-lost-souls_380/index.html
+Blue Mountain in Bloom,£39.32,Four,4,In stock ,Young Adult,https://books.toscrape.com/catalogue/blue-mountain-in-bloom_381/index.html
+Blue House in Bloom,£11.79,Two,2,In stock,Poetry,https://books.toscrape.com/catalogue/blue-house-in-bloom_382/index.html
+Broken Road Under Glass,,Three,3,,,https://books.toscrape.com/catalogue/broken-road-under-glass_383/index.html
+Day Tower in Bloom,£12.01,Two,2,In stock,Sport,https://books.toscrape.com/catalogue/day-tower-in-bloom_384/index.html
+Golden Mountain,£2.89,Five,5, In stock,Thriller,https://books.toscrape.com/catalogue/golden-mountain_385/index.html
+Hollow Island,£10.59,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/hollow-island_386/index.html
+Night City at Dawn,£17.92,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/night-city-at-dawn_387/index.html
+A Forest in Winter,£5.81,Five,5,In stock,Health,https://books.toscrape.com/catalogue/a-forest-in-winter_388/index.html
+Hidden Garden of Forgotten Times,N/A,Four,4, In stock,Art,https://books.toscrape.com/catalogue/hidden-garden-of-forgotten-times_389/index.html
+Blue Mirror at War,£22.77,Two,2, In stock,,https://books.toscrape.com/catalogue/blue-mirror-at-war_390/index.html
+Glass Ghost,£47.12,Four,4,In stock,Poetry,https://books.toscrape.com/catalogue/glass-ghost_391/index.html
+Burning City,£15.37,Three,3,In stock,Sport,https://books.toscrape.com/catalogue/burning-city_392/index.html
+Golden Garden Under Glass,£40.64,Five,5,In stock,Science,https://books.toscrape.com/catalogue/golden-garden-under-glass_393/index.html
+Big Storm in Bloom,£9.48,Four,4, In stock,Romance,https://books.toscrape.com/catalogue/big-storm-in-bloom_394/index.html
+Hidden Shadow,£33.18,Five,5,In stock ,Parenting,https://books.toscrape.com/catalogue/hidden-shadow_395/index.html
+Strange Dream,£57.0,Five,5,In stock,Science,https://books.toscrape.com/catalogue/strange-dream_396/index.html
+Hollow Desert,£11.67,Two,2,In stock ,Young Adult,https://books.toscrape.com/catalogue/hollow-desert_397/index.html
+Big City,£12.85,Five,5,In stock,Parenting,https://books.toscrape.com/catalogue/big-city_398/index.html
+Silent Mirror,£4.78,Five,5,Out Of Stock,Thriller,https://books.toscrape.com/catalogue/silent-mirror_399/index.html
+Long World Beyond the Veil,£31.49,Four,4,Out of stock,Childrens,https://books.toscrape.com/catalogue/long-world-beyond-the-veil_400/index.html
+Little House Beyond the Veil,£14.94,Five,5,In Stock,Classics,https://books.toscrape.com/catalogue/little-house-beyond-the-veil_401/index.html
+Long King of Shadows,£13.87,Three,3,In stock,Classics,https://books.toscrape.com/catalogue/long-king-of-shadows_402/index.html
+Wild Dream,£23.27,Five,5,In stock ,Humor,https://books.toscrape.com/catalogue/wild-dream_403/index.html
+Long Mountain,£29.67,Four,4,In stock ,Parenting,https://books.toscrape.com/catalogue/long-mountain_404/index.html
+Hollow Land at Dawn,£3.39,Four,4,Out of stock,Poetry,https://books.toscrape.com/catalogue/hollow-land-at-dawn_405/index.html
+Frozen Garden of Shadows,£9.77,Five,5,In stock,Crime,https://books.toscrape.com/catalogue/frozen-garden-of-shadows_406/index.html
+Long World and Other Stories,£26.78,One,1,In stock,Nonfiction,https://books.toscrape.com/catalogue/long-world-and-other-stories_407/index.html
+Strange Desert and Other Stories,£3.08,Five,5,Out of stock,Science,https://books.toscrape.com/catalogue/strange-desert-and-other-stories_408/index.html
+Blue Heart of Lies,£10.41,Four,4,In stock ,Fantasy,https://books.toscrape.com/catalogue/blue-heart-of-lies_409/index.html
+Long Mind of Truth,£6.31,Three,3,In stock ,Sequential Art,https://books.toscrape.com/catalogue/long-mind-of-truth_410/index.html
+First Island,£11.22,Four,4,In stock,Young Adult,https://books.toscrape.com/catalogue/first-island_411/index.html
+Burning Path and Stars,£17.59,Four,4,In stock ,Biography,https://books.toscrape.com/catalogue/burning-path-and-stars_412/index.html
+New Storm of the Ages,£53.44,Two,2,In stock,Mystery,https://books.toscrape.com/catalogue/new-storm-of-the-ages_413/index.html
+Bright Garden,£1.95,Four,4,In Stock,Young Adult,https://books.toscrape.com/catalogue/bright-garden_414/index.html
+Day Star of Destiny,£5.73,Three,3,In Stock,Science,https://books.toscrape.com/catalogue/day-star-of-destiny_415/index.html
+Little Bridge and Other Stories,£36.4,Four,4, In stock,,https://books.toscrape.com/catalogue/little-bridge-and-other-stories_416/index.html
+Old Heart and the Sea,£1.44,Five,5,Out of stock,Science Fiction,https://books.toscrape.com/catalogue/old-heart-and-the-sea_417/index.html
+New Dream of Shadows,£16.74,Five,5,Out of stock,Parenting,https://books.toscrape.com/catalogue/new-dream-of-shadows_418/index.html
+Silent Dream,£15.5,Five,5,In stock,Historical Fiction,https://books.toscrape.com/catalogue/silent-dream_419/index.html
+Wild Echo in Winter,£51.92,Five,5,In stock,Sequential Art,https://books.toscrape.com/catalogue/wild-echo-in-winter_420/index.html
+The Echo at War,£25.41,Two,2,In stock ,Health,https://books.toscrape.com/catalogue/the-echo-at-war_421/index.html
+Red Mirror,£20.45,Four,4,Out Of Stock,Biography,https://books.toscrape.com/catalogue/red-mirror_422/index.html
+Strange Soul of Forgotten Times,£18.43,Five,5,In stock,,https://books.toscrape.com/catalogue/strange-soul-of-forgotten-times_423/index.html
+Big Garden,£10.87,Two,2, In stock,Historical Fiction,https://books.toscrape.com/catalogue/big-garden_424/index.html
+Red Mirror and Other Stories,£17.64,Five,5,In stock,Science Fiction,https://books.toscrape.com/catalogue/red-mirror-and-other-stories_425/index.html
+Burning Bridge Between Worlds,£44.8,Five,5,In Stock,Romance,https://books.toscrape.com/catalogue/burning-bridge-between-worlds_426/index.html
+The River and the Sea,£11.75,Four,4,In stock,Music,https://books.toscrape.com/catalogue/the-river-and-the-sea_427/index.html
+Red Fire of Shadows,£19.87,Four,4,In stock,Art,https://books.toscrape.com/catalogue/red-fire-of-shadows_428/index.html
+First Son and Stars,£10.37,Four,4,Out of stock,Art,https://books.toscrape.com/catalogue/first-son-and-stars_429/index.html
+Long Window,£12.4,Two,2,In stock,Poetry,https://books.toscrape.com/catalogue/long-window_430/index.html
+Ancient Shadow of Destiny,£8.44,Two,2,In stock,Sequential Art,https://books.toscrape.com/catalogue/ancient-shadow-of-destiny_431/index.html
+Old Echo in the Dark,N/A,Five,5,In stock,Parenting,https://books.toscrape.com/catalogue/old-echo-in-the-dark_432/index.html
+Night Fire of Destiny,£20.64,Four,4,In stock ,Parenting,https://books.toscrape.com/catalogue/night-fire-of-destiny_433/index.html
+Day Ghost of the Ages,£8.78,Three,3,In stock,Psychology,https://books.toscrape.com/catalogue/day-ghost-of-the-ages_434/index.html
+Lost Shadow,£23.73,One,1,In stock ,Philosophy,https://books.toscrape.com/catalogue/lost-shadow_435/index.html
+Bright Son Beyond the Veil,Â£19.51,Four,4,In stock,Sport,https://books.toscrape.com/catalogue/bright-son-beyond-the-veil_436/index.html
+Golden Queen in Bloom,£7.77,One,1,Out Of Stock,Self Help,https://books.toscrape.com/catalogue/golden-queen-in-bloom_437/index.html
+Wild Desert of Truth,£7.61,Five,5,In stock,Sport,https://books.toscrape.com/catalogue/wild-desert-of-truth_438/index.html
+Blue Garden and Other Stories,£49.35,One,1,Out Of Stock,Sequential Art,https://books.toscrape.com/catalogue/blue-garden-and-other-stories_439/index.html
+Burning Echo in Bloom,£16.03,Two,2,In stock ,Biography,https://books.toscrape.com/catalogue/burning-echo-in-bloom_440/index.html
+Wild River of Forgotten Times,N/A,Two,2,In stock,Biography,https://books.toscrape.com/catalogue/wild-river-of-forgotten-times_441/index.html
+Long Mind of Forgotten Times,£56.55,Four,4,In stock,Nonfiction,https://books.toscrape.com/catalogue/long-mind-of-forgotten-times_442/index.html
+Secret Queen Between Worlds,£29.69,Four,4,In Stock,Psychology,https://books.toscrape.com/catalogue/secret-queen-between-worlds_443/index.html
+Day Clock,£28.67,Five,5,In stock,Crime,https://books.toscrape.com/catalogue/day-clock_444/index.html
+Bright Tower,£33.35,Five,5,In stock,Business,https://books.toscrape.com/catalogue/bright-tower_445/index.html
+Last Ocean Under Glass,£26.77,Five,5, In stock,Classics,https://books.toscrape.com/catalogue/last-ocean-under-glass_446/index.html
+Little Heart,£14.45,Five,5,In Stock,Thriller,https://books.toscrape.com/catalogue/little-heart_48/index.html
+A Garden at Midnight,£9.47,Five,5,In stock ,Parenting,https://books.toscrape.com/catalogue/a-garden-at-midnight_448/index.html
+Last Window,£7.35,Four,4, In stock,Classics,https://books.toscrape.com/catalogue/last-window_449/index.html
+Golden Door of Forgotten Times,£14.94,Two,2,In stock,Sequential Art,https://books.toscrape.com/catalogue/golden-door-of-forgotten-times_450/index.html
+Frozen Son,£19.98,Five,5,Out of stock,Nonfiction,https://books.toscrape.com/catalogue/frozen-son_37/index.html
+Old Ocean of Destiny,£51.62,Two,2,Out of stock,Music,https://books.toscrape.com/catalogue/old-ocean-of-destiny_452/index.html
+Frozen World Under Glass,£19.52,Four,4,In Stock,Health,https://books.toscrape.com/catalogue/frozen-world-under-glass_453/index.html
+Night Heart Under Glass,£25.69,Four,4,In stock,Historical Fiction,https://books.toscrape.com/catalogue/night-heart-under-glass_454/index.html
+Day Mirror,£16.7,Five,5,In stock,Poetry,https://books.toscrape.com/catalogue/day-mirror_455/index.html
+A Clock,£12.49,Five,5, In stock,Science,https://books.toscrape.com/catalogue/a-clock_29/index.html
+Red House of the Ages,£56.76,Four,4,In stock,Nonfiction,https://books.toscrape.com/catalogue/red-house-of-the-ages_457/index.html
+Secret City at War,£27.65,Three,3,In stock,Historical Fiction,https://books.toscrape.com/catalogue/secret-city-at-war_458/index.html
+New Storm,£51.96,Four,4,In stock ,Young Adult,https://books.toscrape.com/catalogue/new-storm_459/index.html
+Bright Garden in Bloom,£2.98,Three,3,In stock ,Horror,https://books.toscrape.com/catalogue/bright-garden-in-bloom_460/index.html
+A Shadow,£3.21,Four,4,In stock,Health,https://books.toscrape.com/catalogue/a-shadow_461/index.html
+Old Path of the North,£4.79,Two,2,In stock,Parenting,https://books.toscrape.com/catalogue/old-path-of-the-north_462/index.html
+Burning World of Truth,£6.86,Five,5,Out Of Stock,Philosophy,https://books.toscrape.com/catalogue/burning-world-of-truth_463/index.html
+Glass Gate Beyond the Veil,£1.74,Four,4,Out of stock,Sequential Art,https://books.toscrape.com/catalogue/glass-gate-beyond-the-veil_464/index.html
+Night Path,£36.08,Three,3,In stock,Biography,https://books.toscrape.com/catalogue/night-path_465/index.html
+Last River Beyond the Veil,£11.46,Four,4,In stock,Humor,https://books.toscrape.com/catalogue/last-river-beyond-the-veil_466/index.html
+First Mirror,£23.72,Two,2,In stock,Childrens,https://books.toscrape.com/catalogue/first-mirror_467/index.html
+Hidden Soul of the Ages,£17.73,Two,2,In stock,Business,https://books.toscrape.com/catalogue/hidden-soul-of-the-ages_468/index.html
+New Door at War,£23.23,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/new-door-at-war_469/index.html
+The Son Between Worlds,£49.79,Three,3,In stock,Childrens,https://books.toscrape.com/catalogue/the-son-between-worlds_470/index.html
+Secret Land,£16.96,Three,3,In Stock,Sport,https://books.toscrape.com/catalogue/secret-land_471/index.html
+Broken Mountain,N/A,Three,3,In Stock,Psychology,https://books.toscrape.com/catalogue/broken-mountain_472/index.html
+Bright Mind of Destiny,£10.67,Four,4,In Stock,Health,https://books.toscrape.com/catalogue/bright-mind-of-destiny_473/index.html
+Old Garden of Truth,£33.91,Five,5,In stock,Food And Drink,https://books.toscrape.com/catalogue/old-garden-of-truth_474/index.html
+Night Mind,£38.46,Four,4,In stock ,Art,https://books.toscrape.com/catalogue/night-mind_475/index.html
+Glass Garden Between Worlds,£10.52,Three,3,In stock,Business,https://books.toscrape.com/catalogue/glass-garden-between-worlds_476/index.html
+Last Clock and Other Stories,£10.43,Four,4,Out of stock,Travel,https://books.toscrape.com/catalogue/last-clock-and-other-stories_477/index.html
+First Shadow Between Worlds,£22.35,Two,2,Out of stock,Poetry,https://books.toscrape.com/catalogue/first-shadow-between-worlds_214/index.html
+Big Gate of the North,N/A,Four,4,Out of stock,Self Help,https://books.toscrape.com/catalogue/big-gate-of-the-north_479/index.html
+Old Heart and Stars,£46.13,Four,4,In Stock,Music,https://books.toscrape.com/catalogue/old-heart-and-stars_480/index.html
+Secret Mind of Lies,£33.48,Three,3,Out Of Stock,Romance,https://books.toscrape.com/catalogue/secret-mind-of-lies_481/index.html
+Last House in Bloom,£3.87,Four,4,Out Of Stock,Romance,https://books.toscrape.com/catalogue/last-house-in-bloom_482/index.html
+Silent Gate,Â£24.16,Four,4,In Stock,Mystery,https://books.toscrape.com/catalogue/silent-gate_483/index.html
+Burning Path of Shadows,£26.3,Five,5, In stock,Sequential Art,https://books.toscrape.com/catalogue/burning-path-of-shadows_484/index.html
+Lost Fire,£16.85,Four,4,In stock ,Mystery,https://books.toscrape.com/catalogue/lost-fire_485/index.html
+Golden Mirror,£59.4,Five,5,In stock ,Art,https://books.toscrape.com/catalogue/golden-mirror_486/index.html
+Big Mind,£6.22,Five,5,Out Of Stock,Parenting,https://books.toscrape.com/catalogue/big-mind_487/index.html
+Hollow Tower in the Dark,£11.19,Four,4,In stock,Nonfiction,https://books.toscrape.com/catalogue/hollow-tower-in-the-dark_488/index.html
+Lost Garden,£14.06,Four,4,In stock,Health,https://books.toscrape.com/catalogue/lost-garden_489/index.html
+Silent Fire in Bloom,£12.65,Five,5,Out of stock,Sequential Art,https://books.toscrape.com/catalogue/silent-fire-in-bloom_490/index.html
+Secret Fire Between Worlds,£5.2,Five,5,In stock,Mystery,https://books.toscrape.com/catalogue/secret-fire-between-worlds_491/index.html
+Silent World Between Worlds,£14.92,Two,2,In stock ,Mystery,https://books.toscrape.com/catalogue/silent-world-between-worlds_492/index.html
+Little Clock at Midnight,£39.07,Four,4,Out of stock,Self Help,https://books.toscrape.com/catalogue/little-clock-at-midnight_493/index.html
+Golden Mind and the Sea,£47.85,Three,3,In stock,Historical Fiction,https://books.toscrape.com/catalogue/golden-mind-and-the-sea_494/index.html
+Glass Voice of Shadows,Â£26.6,Four,4,In stock,Biography,https://books.toscrape.com/catalogue/glass-voice-of-shadows_495/index.html
+Red Door,£48.97,Four,4,Out of stock,Romance,https://books.toscrape.com/catalogue/red-door_496/index.html
+Last Shadow of the North,£12.44,Three,3,In Stock,Self Help,https://books.toscrape.com/catalogue/last-shadow-of-the-north_497/index.html
+The Dream,£19.2,Four,4,In Stock,,https://books.toscrape.com/catalogue/the-dream_498/index.html
+Broken Bridge Under Glass,£19.24,One,1,Out of stock,Business,https://books.toscrape.com/catalogue/broken-bridge-under-glass_50/index.html
+Bright Dream of the Ages,£5.92,Five,5,Out of stock,Humor,https://books.toscrape.com/catalogue/bright-dream-of-the-ages_500/index.html
+Silent Land at War,£12.47,Four,4,In Stock,Childrens,https://books.toscrape.com/catalogue/silent-land-at-war_501/index.html
+Frozen Gate,£8.06,Two,2,In stock ,Crime,https://books.toscrape.com/catalogue/frozen-gate_502/index.html
+Silent Soul in the Dark,£11.66,Four,4,In stock,Young Adult,https://books.toscrape.com/catalogue/silent-soul-in-the-dark_503/index.html
+Blue Fire of Truth,£7.4,Four,4,Out of stock,Business,https://books.toscrape.com/catalogue/blue-fire-of-truth_504/index.html
+Glass Son,N/A,Five,5, In stock,Science Fiction,https://books.toscrape.com/catalogue/glass-son_505/index.html
+Big Mountain,£33.51,Four,4,Out Of Stock,Poetry,https://books.toscrape.com/catalogue/big-mountain_506/index.html
+Day Dream,£10.99,Four,4,In Stock,Thriller,https://books.toscrape.com/catalogue/day-dream_507/index.html
+Secret King of Lost Souls,£24.79,Two,2,In stock,Biography,https://books.toscrape.com/catalogue/secret-king-of-lost-souls_508/index.html
+Secret City Under Glass,£9.71,Four,4,In Stock,Food And Drink,https://books.toscrape.com/catalogue/secret-city-under-glass_509/index.html
+Hidden Path of the North,£13.04,Three,3,In stock,Sport,https://books.toscrape.com/catalogue/hidden-path-of-the-north_510/index.html
+Day Tower,£3.48,Four,4,Out of stock,Poetry,https://books.toscrape.com/catalogue/day-tower_511/index.html
+Blue Ghost at Midnight,£26.44,Four,4,In stock,Humor,https://books.toscrape.com/catalogue/blue-ghost-at-midnight_512/index.html
+Day Soul of Shadows,£22.33,Two,2,In Stock,Business,https://books.toscrape.com/catalogue/day-soul-of-shadows_513/index.html
+First Soul in the Dark,£4.28,Two,2, In stock,Self Help,https://books.toscrape.com/catalogue/first-soul-in-the-dark_514/index.html
+Silent Mind at Midnight,£24.63,Three,3,In stock,,https://books.toscrape.com/catalogue/silent-mind-at-midnight_325/index.html
+Day Star,£19.12,Two,2, In stock,Humor,https://books.toscrape.com/catalogue/day-star_516/index.html
+First Mirror of Truth,£4.71,Five,5,Out of stock,Science,https://books.toscrape.com/catalogue/first-mirror-of-truth_517/index.html
+Burning Sky of Forgotten Times,£21.95,Four,4,In stock,Science Fiction,https://books.toscrape.com/catalogue/burning-sky-of-forgotten-times_518/index.html
+Red Mirror of Forgotten Times,£32.62,Four,4,In stock,Food And Drink,https://books.toscrape.com/catalogue/red-mirror-of-forgotten-times_519/index.html
+Ancient Bridge,£45.84,Four,4,In stock,Philosophy,https://books.toscrape.com/catalogue/ancient-bridge_520/index.html
+Lost Echo in the Dark,£31.92,Five,5,In stock,Business,https://books.toscrape.com/catalogue/lost-echo-in-the-dark_521/index.html
+Broken Dream,£26.2,Three,3,In stock,Mystery,https://books.toscrape.com/catalogue/broken-dream_522/index.html
+Golden Desert at Dawn,£15.4,Five,5,In stock ,Philosophy,https://books.toscrape.com/catalogue/golden-desert-at-dawn_523/index.html
+First Mind of Truth,£17.24,Five,5,In stock,Poetry,https://books.toscrape.com/catalogue/first-mind-of-truth_524/index.html
+Wild Ocean of Truth,,Four,4,,,https://books.toscrape.com/catalogue/wild-ocean-of-truth_525/index.html
+Golden Tower in Bloom,£14.28,Four,4, In stock,Historical Fiction,https://books.toscrape.com/catalogue/golden-tower-in-bloom_526/index.html
+Lost Mind and the Sea,£35.87,Three,3,In stock,Science,https://books.toscrape.com/catalogue/lost-mind-and-the-sea_527/index.html
+Golden Fire,£12.37,Five,5,Out of stock,Philosophy,https://books.toscrape.com/catalogue/golden-fire_528/index.html
+Day Ocean,£13.03,Five,5,In stock,Science,https://books.toscrape.com/catalogue/day-ocean_529/index.html
+Bright House,£23.26,Five,5,Out of stock,Science Fiction,https://books.toscrape.com/catalogue/bright-house_530/index.html
+Burning Ocean and the Sea,N/A,Four,4,In stock ,Thriller,https://books.toscrape.com/catalogue/burning-ocean-and-the-sea_531/index.html
+Lost Road of Shadows,£4.49,Four,4,In stock ,Business,https://books.toscrape.com/catalogue/lost-road-of-shadows_532/index.html
+First Voice in Winter,£20.64,Three,3,In stock,Biography,https://books.toscrape.com/catalogue/first-voice-in-winter_533/index.html
+Old Storm,£33.14,Five,5,In Stock,Mystery,https://books.toscrape.com/catalogue/old-storm_534/index.html
+First Ocean,£25.52,Three,3,Out of stock,Self Help,https://books.toscrape.com/catalogue/first-ocean_535/index.html
+Hidden Mirror of Forgotten Times,£7.04,Four,4,Out of stock,Travel,https://books.toscrape.com/catalogue/hidden-mirror-of-forgotten-times_536/index.html
+Silent Queen of Destiny,£7.31,Five,5,In stock ,Travel,https://books.toscrape.com/catalogue/silent-queen-of-destiny_537/index.html
+Glass Voice Under Glass,£6.93,Three,3,In stock ,Psychology,https://books.toscrape.com/catalogue/glass-voice-under-glass_538/index.html
+Secret Soul at War,£4.55,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/secret-soul-at-war_539/index.html
+Strange House of Forgotten Times,£38.3,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/strange-house-of-forgotten-times_540/index.html
+Lost World of Forgotten Times,£13.64,Three,3,Out of stock,Crime,https://books.toscrape.com/catalogue/lost-world-of-forgotten-times_541/index.html
+Silent Voice of the North,£50.92,Five,5,In stock,Sequential Art,https://books.toscrape.com/catalogue/silent-voice-of-the-north_542/index.html
+Silent Bridge of the North,£24.16,Four,4,In stock,Historical Fiction,https://books.toscrape.com/catalogue/silent-bridge-of-the-north_543/index.html
+Blue Window of Lost Souls,£26.67,Three,3,In stock ,Science,https://books.toscrape.com/catalogue/blue-window-of-lost-souls_544/index.html
+Broken Mountain,N/A,Three,3,In Stock,Psychology,https://books.toscrape.com/catalogue/broken-mountain_472/index.html
+Ancient Clock of Forgotten Times,£1.61,Four,4,Out of stock,Food And Drink,https://books.toscrape.com/catalogue/ancient-clock-of-forgotten-times_546/index.html
+Bright Star,£16.11,One,1,In stock,Health,https://books.toscrape.com/catalogue/bright-star_547/index.html
+Glass Garden,£38.85,Four,4,In Stock,Sequential Art,https://books.toscrape.com/catalogue/glass-garden_548/index.html
+New Shadow,£32.71,Five,5,In stock,Fantasy,https://books.toscrape.com/catalogue/new-shadow_549/index.html
+New Window in the Dark,£7.49,One,1,In stock,Science Fiction,https://books.toscrape.com/catalogue/new-window-in-the-dark_550/index.html
+Wild Mountain,£34.68,Two,2,In stock,Thriller,https://books.toscrape.com/catalogue/wild-mountain_551/index.html
+Strange River of Lost Souls,£7.51,Four,4,In stock,Fantasy,https://books.toscrape.com/catalogue/strange-river-of-lost-souls_552/index.html
+The Dream Beyond the Veil,£23.33,Five,5,In Stock,Horror,https://books.toscrape.com/catalogue/the-dream-beyond-the-veil_553/index.html
+Bright Ocean,£2.1,Five,5, In stock,,https://books.toscrape.com/catalogue/bright-ocean_554/index.html
+Little Clock Under Glass,£21.06,Four,4, In stock,Health,https://books.toscrape.com/catalogue/little-clock-under-glass_555/index.html
+Ancient City of the Ages,£19.84,One,1,In stock,Health,https://books.toscrape.com/catalogue/ancient-city-of-the-ages_556/index.html
+Lost Clock at Midnight,N/A,Five,5,In stock,Horror,https://books.toscrape.com/catalogue/lost-clock-at-midnight_557/index.html
+Day Garden,£56.22,Four,4,In stock ,Fantasy,https://books.toscrape.com/catalogue/day-garden_558/index.html
+Secret Land at War,N/A,Five,5,In stock ,Psychology,https://books.toscrape.com/catalogue/secret-land-at-war_559/index.html
+Secret Dream and the Sea,£5.03,Four,4,In stock,Classics,https://books.toscrape.com/catalogue/secret-dream-and-the-sea_560/index.html
+Red Bridge,£6.84,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/red-bridge_561/index.html
+Silent Garden,£18.13,Two,2,Out of stock,Crime,https://books.toscrape.com/catalogue/silent-garden_562/index.html
+Strange Garden and the Sea,£12.59,Three,3,In stock,Biography,https://books.toscrape.com/catalogue/strange-garden-and-the-sea_563/index.html
+Golden Heart of Lies,£3.12,Five,5, In stock,Sequential Art,https://books.toscrape.com/catalogue/golden-heart-of-lies_564/index.html
+Long Bridge at Midnight,£37.55,Five,5,In stock,Fantasy,https://books.toscrape.com/catalogue/long-bridge-at-midnight_565/index.html
+Night Door Beyond the Veil,£27.94,Four,4,Out of stock,Sequential Art,https://books.toscrape.com/catalogue/night-door-beyond-the-veil_566/index.html
+Frozen Road,£3.4,Four,4,In stock,Nonfiction,https://books.toscrape.com/catalogue/frozen-road_567/index.html
+Frozen Island Between Worlds,£6.73,Five,5,In Stock,,https://books.toscrape.com/catalogue/frozen-island-between-worlds_568/index.html
+Lost Road of Lost Souls,£14.75,Two,2,In Stock,Science Fiction,https://books.toscrape.com/catalogue/lost-road-of-lost-souls_569/index.html
+Old Garden of Lost Souls,£32.47,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/old-garden-of-lost-souls_570/index.html
+New Light Beyond the Veil,£51.3,Three,3,In Stock,Philosophy,https://books.toscrape.com/catalogue/new-light-beyond-the-veil_571/index.html
+Blue Mountain,£48.01,Three,3,In stock,Business,https://books.toscrape.com/catalogue/blue-mountain_572/index.html
+Bright Gate Between Worlds,£37.76,Five,5,In stock ,Science,https://books.toscrape.com/catalogue/bright-gate-between-worlds_573/index.html
+Little Dream in Bloom,£4.31,One,1,In Stock,Crime,https://books.toscrape.com/catalogue/little-dream-in-bloom_574/index.html
+Glass Storm,£17.8,Four,4,In stock,Travel,https://books.toscrape.com/catalogue/glass-storm_575/index.html
+Frozen Mind in Winter,£2.29,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/frozen-mind-in-winter_576/index.html
+Day Fire Under Glass,£23.8,Three,3,Out Of Stock,Health,https://books.toscrape.com/catalogue/day-fire-under-glass_577/index.html
+Lost World in Winter,£24.11,Four,4,In stock ,Parenting,https://books.toscrape.com/catalogue/lost-world-in-winter_578/index.html
+Glass Queen,£3.15,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/glass-queen_579/index.html
+Lost Queen,£12.47,Five,5,In stock,Travel,https://books.toscrape.com/catalogue/lost-queen_580/index.html
+Old Echo and Stars,£38.32,Three,3,In Stock,Nonfiction,https://books.toscrape.com/catalogue/old-echo-and-stars_581/index.html
+Hollow Voice,£4.26,Four,4,Out Of Stock,Food And Drink,https://books.toscrape.com/catalogue/hollow-voice_582/index.html
+Old Echo at Midnight,£9.66,Four,4,In stock ,Philosophy,https://books.toscrape.com/catalogue/old-echo-at-midnight_583/index.html
+The Dream and Other Stories,£3.88,Five,5,In stock ,Horror,https://books.toscrape.com/catalogue/the-dream-and-other-stories_584/index.html
+Red King of the North,N/A,Five,5,In stock,Health,https://books.toscrape.com/catalogue/red-king-of-the-north_585/index.html
+Silent Ocean in Winter,£34.22,Five,5,In stock,Travel,https://books.toscrape.com/catalogue/silent-ocean-in-winter_586/index.html
+Ancient Dream,£30.05,Five,5,In stock,Childrens,https://books.toscrape.com/catalogue/ancient-dream_587/index.html
+Secret City Between Worlds,£19.93,Three,3,In stock,Mystery,https://books.toscrape.com/catalogue/secret-city-between-worlds_588/index.html
+Glass Garden Between Worlds,£10.52,Three,3,In stock,Business,https://books.toscrape.com/catalogue/glass-garden-between-worlds_476/index.html
+Ancient Path at Dawn,£20.02,Two,2,Out of stock,Mystery,https://books.toscrape.com/catalogue/ancient-path-at-dawn_590/index.html
+Strange Star,£2.96,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/strange-star_591/index.html
+Red Heart Beyond the Veil,Â£24.2,Three,3, In stock,,https://books.toscrape.com/catalogue/red-heart-beyond-the-veil_592/index.html
+Secret Road at Dawn,£22.86,Four,4, In stock,Thriller,https://books.toscrape.com/catalogue/secret-road-at-dawn_593/index.html
+Ancient Tower and the Sea,£31.78,Three,3,In stock,Science,https://books.toscrape.com/catalogue/ancient-tower-and-the-sea_594/index.html
+The Storm of Forgotten Times,,Five,5,,,https://books.toscrape.com/catalogue/the-storm-of-forgotten-times_595/index.html
+Night House,£3.75,Four,4,Out of stock,Parenting,https://books.toscrape.com/catalogue/night-house_596/index.html
+Strange Mirror in Bloom,£17.56,Four,4,In stock ,Psychology,https://books.toscrape.com/catalogue/strange-mirror-in-bloom_597/index.html
+Bright Desert,£27.29,One,1,In stock,Psychology,https://books.toscrape.com/catalogue/bright-desert_598/index.html
+Little Garden and Stars,£2.7,Five,5,In stock,Thriller,https://books.toscrape.com/catalogue/little-garden-and-stars_599/index.html
+A Desert and Other Stories,£5.69,Three,3,Out Of Stock,Classics,https://books.toscrape.com/catalogue/a-desert-and-other-stories_600/index.html
+Dark Forest,£24.6,Three,3,In stock ,Business,https://books.toscrape.com/catalogue/dark-forest_601/index.html
+Last Clock,£19.73,Five,5,In stock,Business,https://books.toscrape.com/catalogue/last-clock_602/index.html
+Last Mountain of Lies,£17.55,Three,3,In stock,Poetry,https://books.toscrape.com/catalogue/last-mountain-of-lies_603/index.html
+Big Storm in Bloom,£9.48,Four,4, In stock,Romance,https://books.toscrape.com/catalogue/big-storm-in-bloom_394/index.html
+Long Son at War,£46.35,Three,3,In stock,Fantasy,https://books.toscrape.com/catalogue/long-son-at-war_605/index.html
+Bright Mirror in Winter,£7.74,Four,4,In stock,Philosophy,https://books.toscrape.com/catalogue/bright-mirror-in-winter_606/index.html
+Old Son and the Sea,£24.39,Four,4,Out Of Stock,Travel,https://books.toscrape.com/catalogue/old-son-and-the-sea_607/index.html
+Ancient Fire in the Dark,£13.72,Three,3, In stock,Self Help,https://books.toscrape.com/catalogue/ancient-fire-in-the-dark_608/index.html
+New Heart in Bloom,£3.27,Four,4,In stock,,https://books.toscrape.com/catalogue/new-heart-in-bloom_609/index.html
+New Mirror,£57.96,Three,3,In stock,Sequential Art,https://books.toscrape.com/catalogue/new-mirror_11/index.html
+Dark Soul,£9.84,Two,2,Out Of Stock,Fantasy,https://books.toscrape.com/catalogue/dark-soul_611/index.html
+Broken Ocean and Stars,£1.3,Four,4,In stock,Health,https://books.toscrape.com/catalogue/broken-ocean-and-stars_612/index.html
+Bright Dream,£12.33,Three,3,Out Of Stock,Young Adult,https://books.toscrape.com/catalogue/bright-dream_613/index.html
+Burning River,£6.29,Five,5,Out Of Stock,Romance,https://books.toscrape.com/catalogue/burning-river_614/index.html
+New Mirror of Shadows,£9.81,Two,2,In stock,Nonfiction,https://books.toscrape.com/catalogue/new-mirror-of-shadows_615/index.html
+Hollow Mountain at War,£13.35,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/hollow-mountain-at-war_616/index.html
+Wild Clock of the North,£13.9,Three,3,In stock,Music,https://books.toscrape.com/catalogue/wild-clock-of-the-north_617/index.html
+Ancient Mind,£7.22,Two,2,In stock,Science Fiction,https://books.toscrape.com/catalogue/ancient-mind_618/index.html
+Long Son of the North,£7.18,Three,3,Out of stock,Business,https://books.toscrape.com/catalogue/long-son-of-the-north_619/index.html
+Strange Mountain Between Worlds,£8.64,Two,2,In stock,Fantasy,https://books.toscrape.com/catalogue/strange-mountain-between-worlds_620/index.html
+Glass Desert,Â£53.5,Five,5,In stock,Food And Drink,https://books.toscrape.com/catalogue/glass-desert_621/index.html
+Day King of Destiny,£56.64,Four,4,In stock,Music,https://books.toscrape.com/catalogue/day-king-of-destiny_622/index.html
+Strange Bridge Beyond the Veil,£3.63,Five,5,In stock,Business,https://books.toscrape.com/catalogue/strange-bridge-beyond-the-veil_623/index.html
+Night Shadow in Winter,£12.35,Five,5,In stock,Travel,https://books.toscrape.com/catalogue/night-shadow-in-winter_624/index.html
+Old City of Lies,£27.6,Three,3,Out of stock,Romance,https://books.toscrape.com/catalogue/old-city-of-lies_625/index.html
+Ancient Mind,£7.22,Two,2,In stock,Science Fiction,https://books.toscrape.com/catalogue/ancient-mind_618/index.html
+Secret City,£3.88,Five,5,In stock,,https://books.toscrape.com/catalogue/secret-city_627/index.html
+Hollow River,£31.36,Three,3,In stock ,Health,https://books.toscrape.com/catalogue/hollow-river_628/index.html
+Burning Bridge,£12.54,Five,5,In stock,Mystery,https://books.toscrape.com/catalogue/burning-bridge_629/index.html
+Dark Path Beyond the Veil,£27.26,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/dark-path-beyond-the-veil_630/index.html
+Long Ghost at Dawn,£14.24,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/long-ghost-at-dawn_631/index.html
+Dark Garden in the Dark,£17.1,Four,4,In stock,Sequential Art,https://books.toscrape.com/catalogue/dark-garden-in-the-dark_632/index.html
+Long City,£22.99,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/long-city_633/index.html
+Big Bridge of Truth,£14.3,Four,4,Out of stock,,https://books.toscrape.com/catalogue/big-bridge-of-truth_634/index.html
+Strange King,£22.16,Five,5, In stock,Psychology,https://books.toscrape.com/catalogue/strange-king_635/index.html
+Ancient Island at Midnight,£9.37,Four,4,In stock,Poetry,https://books.toscrape.com/catalogue/ancient-island-at-midnight_636/index.html
+Hidden Mountain,£3.69,Five,5,Out of stock,Mystery,https://books.toscrape.com/catalogue/hidden-mountain_637/index.html
+Silent Door,£8.87,Two,2,In stock,Sport,https://books.toscrape.com/catalogue/silent-door_638/index.html
+Silent Road and Stars,£31.3,Three,3,In stock,Mystery,https://books.toscrape.com/catalogue/silent-road-and-stars_639/index.html
+New World at Midnight,£39.29,Four,4,Out Of Stock,Parenting,https://books.toscrape.com/catalogue/new-world-at-midnight_640/index.html
+Frozen Shadow,Â£51.66,Five,5,Out of stock,Philosophy,https://books.toscrape.com/catalogue/frozen-shadow_641/index.html
+Hollow Storm of Destiny,£19.73,One,1,In stock,Childrens,https://books.toscrape.com/catalogue/hollow-storm-of-destiny_642/index.html
+Hidden Light,£33.92,One,1,In stock,Philosophy,https://books.toscrape.com/catalogue/hidden-light_643/index.html
+Wild Queen of Shadows,£19.84,One,1, In stock,Sequential Art,https://books.toscrape.com/catalogue/wild-queen-of-shadows_644/index.html
+Hollow Storm Under Glass,£1.08,Three,3,In stock,Sport,https://books.toscrape.com/catalogue/hollow-storm-under-glass_645/index.html
+Old Fire of the Ages,£7.54,Four,4,In stock,Childrens,https://books.toscrape.com/catalogue/old-fire-of-the-ages_646/index.html
+Old Tower of the Ages,£43.99,Five,5,In stock,Biography,https://books.toscrape.com/catalogue/old-tower-of-the-ages_647/index.html
+Lost Clock,£13.69,Four,4,In stock ,Poetry,https://books.toscrape.com/catalogue/lost-clock_648/index.html
+Day Soul of Shadows,£22.33,Two,2,In Stock,Business,https://books.toscrape.com/catalogue/day-soul-of-shadows_513/index.html
+New Path of the North,£32.97,Two,2, In stock,Young Adult,https://books.toscrape.com/catalogue/new-path-of-the-north_128/index.html
+Frozen Son and the Sea,£16.15,Four,4,In stock,Sport,https://books.toscrape.com/catalogue/frozen-son-and-the-sea_651/index.html
+Night City in Winter,£19.95,Four,4,In stock,Biography,https://books.toscrape.com/catalogue/night-city-in-winter_652/index.html
+Burning Ghost,£13.74,Five,5,In stock,Humor,https://books.toscrape.com/catalogue/burning-ghost_653/index.html
+Strange Ghost in the Dark,£27.72,Five,5,In stock,Sequential Art,https://books.toscrape.com/catalogue/strange-ghost-in-the-dark_654/index.html
+Silent World,£6.84,Five,5,In stock,Science Fiction,https://books.toscrape.com/catalogue/silent-world_655/index.html
+Secret Window at Midnight,£3.81,Four,4,In stock,Classics,https://books.toscrape.com/catalogue/secret-window-at-midnight_656/index.html
+Long Sky at Dawn,£4.87,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/long-sky-at-dawn_657/index.html
+A Desert of Destiny,N/A,Four,4,Out Of Stock,Psychology,https://books.toscrape.com/catalogue/a-desert-of-destiny_658/index.html
+Secret Heart and Stars,£5.41,Four,4,In stock,Self Help,https://books.toscrape.com/catalogue/secret-heart-and-stars_659/index.html
+Glass Heart of Destiny,£12.7,Five,5,In stock,Classics,https://books.toscrape.com/catalogue/glass-heart-of-destiny_660/index.html
+Frozen Forest,N/A,Four,4,Out of stock,Food And Drink,https://books.toscrape.com/catalogue/frozen-forest_661/index.html
+Glass House and Stars,£27.25,Four,4,Out of stock,Psychology,https://books.toscrape.com/catalogue/glass-house-and-stars_662/index.html
+Glass Sky of Shadows,£8.28,Three,3,In stock,Food And Drink,https://books.toscrape.com/catalogue/glass-sky-of-shadows_663/index.html
+Blue Fire Beyond the Veil,£25.81,Five,5,Out of stock,Horror,https://books.toscrape.com/catalogue/blue-fire-beyond-the-veil_664/index.html
+Red Ghost Between Worlds,£38.08,Three,3,In Stock,Crime,https://books.toscrape.com/catalogue/red-ghost-between-worlds_665/index.html
+Glass Storm at War,£11.04,Four,4,In stock ,Science Fiction,https://books.toscrape.com/catalogue/glass-storm-at-war_666/index.html
+Bright Storm,£5.76,Three,3,Out of stock,Fantasy,https://books.toscrape.com/catalogue/bright-storm_667/index.html
+Red Ghost of Destiny,£59.5,Two,2, In stock,Travel,https://books.toscrape.com/catalogue/red-ghost-of-destiny_668/index.html
+The Gate and Stars,£4.06,Five,5,In stock,Romance,https://books.toscrape.com/catalogue/the-gate-and-stars_669/index.html
+Ancient House of Shadows,£14.96,Five,5,Out of stock,Sport,https://books.toscrape.com/catalogue/ancient-house-of-shadows_670/index.html
+Day Garden and Stars,£11.26,Five,5,In stock,Romance,https://books.toscrape.com/catalogue/day-garden-and-stars_671/index.html
+Secret King,£48.7,Four,4,Out Of Stock,Science,https://books.toscrape.com/catalogue/secret-king_672/index.html
+Wild Path,£21.47,Four,4,In stock,Young Adult,https://books.toscrape.com/catalogue/wild-path_673/index.html
+Little Door Beyond the Veil,£31.09,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/little-door-beyond-the-veil_674/index.html
+Bright Light,£1.79,Four,4,Out of stock,Thriller,https://books.toscrape.com/catalogue/bright-light_675/index.html
+Red Son Under Glass,£7.84,One,1, In stock,Childrens,https://books.toscrape.com/catalogue/red-son-under-glass_676/index.html
+Bright Mountain Under Glass,£1.16,Four,4,In stock ,Biography,https://books.toscrape.com/catalogue/bright-mountain-under-glass_677/index.html
+Old Star of the North,£9.3,Four,4,In Stock,Biography,https://books.toscrape.com/catalogue/old-star-of-the-north_678/index.html
+Red River and Other Stories,£31.35,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/red-river-and-other-stories_679/index.html
+Ancient Dream of the Ages,£9.39,Five,5,Out of stock,Psychology,https://books.toscrape.com/catalogue/ancient-dream-of-the-ages_680/index.html
+Hidden Door,£14.72,Five,5,In stock,Biography,https://books.toscrape.com/catalogue/hidden-door_681/index.html
+The Forest,£8.48,Five,5,In stock,Sport,https://books.toscrape.com/catalogue/the-forest_682/index.html
+New Gate at Midnight,£3.63,Five,5,Out Of Stock,Psychology,https://books.toscrape.com/catalogue/new-gate-at-midnight_683/index.html
+Night Desert,£28.0,Four,4,Out of stock,Food And Drink,https://books.toscrape.com/catalogue/night-desert_684/index.html
+Little Desert of the Ages,£50.12,Three,3,Out Of Stock,,https://books.toscrape.com/catalogue/little-desert-of-the-ages_685/index.html
+New Forest,£21.59,Four,4,In Stock,Fantasy,https://books.toscrape.com/catalogue/new-forest_686/index.html
+Golden Road,£13.96,Three,3,In stock,Childrens,https://books.toscrape.com/catalogue/golden-road_687/index.html
+Wild Soul of Shadows,£1.67,Three,3,In stock,Art,https://books.toscrape.com/catalogue/wild-soul-of-shadows_688/index.html
+Bright Gate Under Glass,£10.61,Four,4,In stock,Music,https://books.toscrape.com/catalogue/bright-gate-under-glass_689/index.html
+Hollow Mind Between Worlds,£34.72,Four,4,In stock,Psychology,https://books.toscrape.com/catalogue/hollow-mind-between-worlds_690/index.html
+Ancient Storm,£11.79,Two,2,In stock,Health,https://books.toscrape.com/catalogue/ancient-storm_691/index.html
+Old Garden,£59.05,Four,4,In Stock,Travel,https://books.toscrape.com/catalogue/old-garden_692/index.html
+Big Gate Under Glass,£29.28,Four,4,In stock,Mystery,https://books.toscrape.com/catalogue/big-gate-under-glass_693/index.html
+Ancient Island of Lies,£14.02,Four,4,In stock,Food And Drink,https://books.toscrape.com/catalogue/ancient-island-of-lies_694/index.html
+Night Garden Under Glass,£13.8,Three,3,In Stock,Horror,https://books.toscrape.com/catalogue/night-garden-under-glass_695/index.html
+Blue Ocean,£13.92,Four,4,In stock,Crime,https://books.toscrape.com/catalogue/blue-ocean_696/index.html
+New World,N/A,Four,4,In stock,Mystery,https://books.toscrape.com/catalogue/new-world_697/index.html
+Secret Mirror,N/A,Five,5,In stock,Sport,https://books.toscrape.com/catalogue/secret-mirror_698/index.html
+Night Son and Other Stories,£23.79,Three,3,In stock,Nonfiction,https://books.toscrape.com/catalogue/night-son-and-other-stories_699/index.html
+Last Mirror,£39.01,Three,3, In stock,Romance,https://books.toscrape.com/catalogue/last-mirror_700/index.html
+Strange World in Winter,£29.52,Five,5,In stock,Business,https://books.toscrape.com/catalogue/strange-world-in-winter_701/index.html
+Ancient Heart at War,£16.65,One,1,In Stock,Crime,https://books.toscrape.com/catalogue/ancient-heart-at-war_702/index.html
+Last Ocean Between Worlds,£10.89,Five,5,In stock,Psychology,https://books.toscrape.com/catalogue/last-ocean-between-worlds_703/index.html
+Old Light,Â£3.69,Four,4,In stock,Romance,https://books.toscrape.com/catalogue/old-light_704/index.html
+Wild Echo Between Worlds,£27.88,Three,3,In stock,Childrens,https://books.toscrape.com/catalogue/wild-echo-between-worlds_705/index.html
+Red Garden,£24.44,Two,2,In stock,Mystery,https://books.toscrape.com/catalogue/red-garden_706/index.html
+The Fire in Winter,£26.78,Three,3,In stock,Business,https://books.toscrape.com/catalogue/the-fire-in-winter_707/index.html
+Last Shadow at War,£55.44,One,1,In stock,Fantasy,https://books.toscrape.com/catalogue/last-shadow-at-war_708/index.html
+Blue Clock of the Ages,£3.68,Four,4,Out of stock,Art,https://books.toscrape.com/catalogue/blue-clock-of-the-ages_709/index.html
+Night Mind at Midnight,£14.04,Two,2,In stock ,Thriller,https://books.toscrape.com/catalogue/night-mind-at-midnight_710/index.html
+A Star,£25.65,Three,3,In stock,Parenting,https://books.toscrape.com/catalogue/a-star_711/index.html
+Day King of the Ages,£15.18,One,1,In stock,Horror,https://books.toscrape.com/catalogue/day-king-of-the-ages_712/index.html
+Broken House of Shadows,£17.66,Four,4,Out Of Stock,Historical Fiction,https://books.toscrape.com/catalogue/broken-house-of-shadows_713/index.html
+Last Road at War,£41.6,Three,3,In stock,Self Help,https://books.toscrape.com/catalogue/last-road-at-war_714/index.html
+The Soul,£34.58,Three,3,In stock,Biography,https://books.toscrape.com/catalogue/the-soul_715/index.html
+Strange Garden Between Worlds,£53.82,Three,3,In Stock,Business,https://books.toscrape.com/catalogue/strange-garden-between-worlds_716/index.html
+Dark World,£8.98,Five,5,In stock,Horror,https://books.toscrape.com/catalogue/dark-world_717/index.html
+Ancient King of the Ages,£7.37,Two,2,In Stock,Science Fiction,https://books.toscrape.com/catalogue/ancient-king-of-the-ages_718/index.html
+The Sky,£12.63,Two,2,In Stock,Mystery,https://books.toscrape.com/catalogue/the-sky_719/index.html
+New Road of Destiny,£29.15,Two,2,In stock ,Nonfiction,https://books.toscrape.com/catalogue/new-road-of-destiny_720/index.html
+Red Clock,N/A,Four,4,In stock,Historical Fiction,https://books.toscrape.com/catalogue/red-clock_721/index.html
+First Light,£3.06,One,1,Out of stock,Childrens,https://books.toscrape.com/catalogue/first-light_722/index.html
+Ancient Dream at Midnight,£27.31,Two,2,Out of stock,Childrens,https://books.toscrape.com/catalogue/ancient-dream-at-midnight_723/index.html
+Silent Son at War,£10.34,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/silent-son-at-war_724/index.html
+Big Mind of Truth,£28.12,One,1,In Stock,Nonfiction,https://books.toscrape.com/catalogue/big-mind-of-truth_725/index.html
+Dark Dream of Forgotten Times,£22.7,Two,2, In stock,Romance,https://books.toscrape.com/catalogue/dark-dream-of-forgotten-times_726/index.html
+Red Shadow Between Worlds,£25.65,Four,4,In stock ,Poetry,https://books.toscrape.com/catalogue/red-shadow-between-worlds_727/index.html
+Burning Storm Between Worlds,£26.17,One,1,In stock,Self Help,https://books.toscrape.com/catalogue/burning-storm-between-worlds_728/index.html
+Glass Shadow,£45.53,Five,5,In Stock,Romance,https://books.toscrape.com/catalogue/glass-shadow_729/index.html
+Lost Ghost in the Dark,£9.14,Two,2,In stock,Self Help,https://books.toscrape.com/catalogue/lost-ghost-in-the-dark_730/index.html
+Broken River,£3.55,Five,5, In stock,Science,https://books.toscrape.com/catalogue/broken-river_731/index.html
+Red Tower of Destiny,£9.99,Two,2,In stock,Travel,https://books.toscrape.com/catalogue/red-tower-of-destiny_732/index.html
+Long Fire of Forgotten Times,£18.14,Four,4,Out Of Stock,Humor,https://books.toscrape.com/catalogue/long-fire-of-forgotten-times_733/index.html
+New Garden,£16.54,Five,5, In stock,Horror,https://books.toscrape.com/catalogue/new-garden_734/index.html
+A Mind of the Ages,£9.44,Two,2,In stock,Biography,https://books.toscrape.com/catalogue/a-mind-of-the-ages_735/index.html
+New Road of Shadows,£20.38,Four,4,In stock ,Young Adult,https://books.toscrape.com/catalogue/new-road-of-shadows_736/index.html
+Red Mountain of Destiny,£21.29,Five,5,In stock,Self Help,https://books.toscrape.com/catalogue/red-mountain-of-destiny_737/index.html
+Hollow Land,£12.14,Five,5,In stock,Nonfiction,https://books.toscrape.com/catalogue/hollow-land_738/index.html
+Dark Mountain Between Worlds,£39.03,Five,5,In Stock,Young Adult,https://books.toscrape.com/catalogue/dark-mountain-between-worlds_739/index.html
+Red Tower and Stars,£32.81,Three,3,In stock,Travel,https://books.toscrape.com/catalogue/red-tower-and-stars_740/index.html
+Lost Star of the North,£13.19,Five,5,In Stock,Fantasy,https://books.toscrape.com/catalogue/lost-star-of-the-north_741/index.html
+Red Door at Dawn,£2.25,Three,3,In stock,Science Fiction,https://books.toscrape.com/catalogue/red-door-at-dawn_742/index.html
+Long Shadow in Bloom,£32.14,One,1,In stock,Music,https://books.toscrape.com/catalogue/long-shadow-in-bloom_743/index.html
+Night Mountain of Lost Souls,£27.41,Three,3,In stock,,https://books.toscrape.com/catalogue/night-mountain-of-lost-souls_744/index.html
+Glass Sky,£32.48,Four,4,In stock,Horror,https://books.toscrape.com/catalogue/glass-sky_745/index.html
+Last Mountain,£39.99,Five,5,Out Of Stock,Fantasy,https://books.toscrape.com/catalogue/last-mountain_746/index.html
+Secret Dream,£19.27,Four,4,In Stock,Historical Fiction,https://books.toscrape.com/catalogue/secret-dream_747/index.html
+Bright Son of the Ages,£11.62,Three,3,In stock,Historical Fiction,https://books.toscrape.com/catalogue/bright-son-of-the-ages_748/index.html
+Dark Echo Beyond the Veil,£13.5,Four,4,Out of stock,Health,https://books.toscrape.com/catalogue/dark-echo-beyond-the-veil_749/index.html
+First Clock at Dawn,£31.46,Four,4,In stock,Parenting,https://books.toscrape.com/catalogue/first-clock-at-dawn_750/index.html
+Lost Voice and Stars,£32.29,Three,3,In stock,,https://books.toscrape.com/catalogue/lost-voice-and-stars_751/index.html
+Last House,£22.55,Four,4,Out Of Stock,,https://books.toscrape.com/catalogue/last-house_752/index.html
+Blue Land at Midnight,£22.03,Four,4,Out Of Stock,Parenting,https://books.toscrape.com/catalogue/blue-land-at-midnight_753/index.html
+Long Son,£31.9,Four,4,In stock,Art,https://books.toscrape.com/catalogue/long-son_754/index.html
+Glass Sky at Midnight,£24.93,Four,4,In stock,Science Fiction,https://books.toscrape.com/catalogue/glass-sky-at-midnight_755/index.html
+A Path of the Ages,£32.13,Five,5,In Stock,Childrens,https://books.toscrape.com/catalogue/a-path-of-the-ages_756/index.html
+Little King,£28.17,Five,5,Out of stock,,https://books.toscrape.com/catalogue/little-king_757/index.html
+First House,£29.82,Five,5,In stock ,Romance,https://books.toscrape.com/catalogue/first-house_758/index.html
+Day Mirror Under Glass,£33.79,Two,2,In stock,Science,https://books.toscrape.com/catalogue/day-mirror-under-glass_759/index.html
+Broken Sky in Winter,£30.24,Two,2,In stock,Sport,https://books.toscrape.com/catalogue/broken-sky-in-winter_760/index.html
+The Son,£10.91,Four,4,In stock,Sequential Art,https://books.toscrape.com/catalogue/the-son_761/index.html
+Long Soul,£8.5,Five,5,In Stock,Philosophy,https://books.toscrape.com/catalogue/long-soul_762/index.html
+Golden Mountain of Destiny,£33.54,Five,5,In stock,Philosophy,https://books.toscrape.com/catalogue/golden-mountain-of-destiny_763/index.html
+Glass Mind of the Ages,£24.73,Two,2,In stock,Poetry,https://books.toscrape.com/catalogue/glass-mind-of-the-ages_764/index.html
+Long Door,£32.1,Five,5,In stock,Mystery,https://books.toscrape.com/catalogue/long-door_765/index.html
+The Door of Forgotten Times,£1.32,Three,3,Out of stock,Fantasy,https://books.toscrape.com/catalogue/the-door-of-forgotten-times_766/index.html
+Red Shadow,£4.83,Four,4,In Stock,Crime,https://books.toscrape.com/catalogue/red-shadow_767/index.html
+Bright World Under Glass,£12.84,Three,3,In stock,Young Adult,https://books.toscrape.com/catalogue/bright-world-under-glass_768/index.html
+Silent Garden of the North,£11.46,Five,5,In stock ,Thriller,https://books.toscrape.com/catalogue/silent-garden-of-the-north_769/index.html
+Night River of Lies,£9.45,Three,3,In stock,Sport,https://books.toscrape.com/catalogue/night-river-of-lies_770/index.html
+Bright Voice at Dawn,£6.2,Three,3,In stock,Self Help,https://books.toscrape.com/catalogue/bright-voice-at-dawn_771/index.html
+Hidden Bridge and Stars,£9.43,Four,4,In stock,Childrens,https://books.toscrape.com/catalogue/hidden-bridge-and-stars_772/index.html
+Glass River in the Dark,£5.48,Five,5,In stock,Psychology,https://books.toscrape.com/catalogue/glass-river-in-the-dark_773/index.html
+Bright Mind of Destiny,£10.67,Four,4,In Stock,Health,https://books.toscrape.com/catalogue/bright-mind-of-destiny_473/index.html
+Blue Shadow Under Glass,£27.9,Five,5,Out of stock,Historical Fiction,https://books.toscrape.com/catalogue/blue-shadow-under-glass_775/index.html
+Frozen Soul and Other Stories,£28.93,Three,3,Out Of Stock,Sequential Art,https://books.toscrape.com/catalogue/frozen-soul-and-other-stories_776/index.html
+New Sky,£14.91,Five,5,In stock,Historical Fiction,https://books.toscrape.com/catalogue/new-sky_777/index.html
+Bright Mind and Other Stories,£30.7,Five,5,In stock,Mystery,https://books.toscrape.com/catalogue/bright-mind-and-other-stories_778/index.html
+Bright Ghost,£21.39,Five,5,Out of stock,Horror,https://books.toscrape.com/catalogue/bright-ghost_779/index.html
+Big Dream Between Worlds,£30.45,Four,4,In Stock,Humor,https://books.toscrape.com/catalogue/big-dream-between-worlds_780/index.html
+Ancient Forest of the Ages,£15.26,Two,2,In stock,Parenting,https://books.toscrape.com/catalogue/ancient-forest-of-the-ages_781/index.html
+Old Island and Stars,£31.96,Five,5,Out of stock,Sequential Art,https://books.toscrape.com/catalogue/old-island-and-stars_782/index.html
+First Door in Bloom,N/A,Two,2,In stock,Philosophy,https://books.toscrape.com/catalogue/first-door-in-bloom_783/index.html
+Night Ocean,£3.11,Two,2,In stock,Art,https://books.toscrape.com/catalogue/night-ocean_784/index.html
+Little Ghost in the Dark,£9.32,Three,3,In stock,Young Adult,https://books.toscrape.com/catalogue/little-ghost-in-the-dark_785/index.html
+Last Storm,£8.45,Four,4, In stock,Historical Fiction,https://books.toscrape.com/catalogue/last-storm_786/index.html
+Broken Desert at Dawn,N/A,Three,3,Out of stock,Nonfiction,https://books.toscrape.com/catalogue/broken-desert-at-dawn_787/index.html
+Glass Forest,Â£13.6,Two,2,In stock,Psychology,https://books.toscrape.com/catalogue/glass-forest_788/index.html
+Golden River,£49.58,Five,5,In stock,Sequential Art,https://books.toscrape.com/catalogue/golden-river_789/index.html
+Blue Storm at Dawn,£5.26,Two,2,In Stock,Sequential Art,https://books.toscrape.com/catalogue/blue-storm-at-dawn_790/index.html
+Secret Ocean,£5.67,Five,5,Out of stock,Mystery,https://books.toscrape.com/catalogue/secret-ocean_791/index.html
+Golden Island of Destiny,£17.83,Five,5,In Stock,Romance,https://books.toscrape.com/catalogue/golden-island-of-destiny_792/index.html
+Hollow Mountain,£51.97,Four,4,Out Of Stock,Poetry,https://books.toscrape.com/catalogue/hollow-mountain_793/index.html
+Big Soul Under Glass,£15.82,Four,4,In stock ,Humor,https://books.toscrape.com/catalogue/big-soul-under-glass_794/index.html
+Bright Soul,£18.0,Four,4, In stock,Mystery,https://books.toscrape.com/catalogue/bright-soul_795/index.html
+Bright Path,N/A,Three,3,Out of stock,Historical Fiction,https://books.toscrape.com/catalogue/bright-path_796/index.html
+Day River at Dawn,N/A,Five,5,In Stock,Young Adult,https://books.toscrape.com/catalogue/day-river-at-dawn_364/index.html
+Broken Ghost at Midnight,£23.72,Five,5,In stock,Biography,https://books.toscrape.com/catalogue/broken-ghost-at-midnight_798/index.html
+First Fire,£25.92,Two,2,In stock,Travel,https://books.toscrape.com/catalogue/first-fire_799/index.html
+Red Land and the Sea,£46.53,Three,3,In Stock,Classics,https://books.toscrape.com/catalogue/red-land-and-the-sea_800/index.html

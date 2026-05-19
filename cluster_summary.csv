@@ -1,0 +1,5 @@
+cluster,n_books,avg_price,avg_rating,pct_stock,top_genre
+0,159,21.95,3.5,0.85,Childrens
+1,215,19.24,3.63,0.8,Sequential Art
+2,158,19.25,3.75,0.78,Mystery
+3,189,21.29,3.77,0.77,Parenting

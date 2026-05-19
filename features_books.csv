@@ -1,0 +1,722 @@
+title,rating,genre,price,in_stock,genre_enc,price_scaled,price_bin,rating_cat
+Little Dream,3,Biography,2.43,1,1,0.023275714530207,Low,Mid
+Broken Land And Other Stories,4,Young Adult,23.98,1,27,0.3920931028581209,Mid,High
+Golden Light,3,Sequential Art,2.35,0,23,0.0219065548519596,Low,Mid
+Day Mountain At War,3,Health,1.97,0,8,0.015403046380284,Low,Mid
+Day Desert And The Sea,3,Horror,4.74,1,10,0.0628102002396029,Low,Mid
+Silent Bridge,4,Philosophy,5.54,0,16,0.0765017970220777,Low,High
+Dark Garden In Bloom,3,Parenting,33.29,1,15,0.5514290604141708,Mid,Mid
+Old Son Under Glass,3,Self Help,16.82,1,22,0.2695533116549718,Mid,Mid
+Dark Ghost,4,Classics,35.29,1,4,0.5856580523703577,High,High
+Last Path Beyond The Veil,5,Mystery,25.01,0,13,0.4097210337155572,Mid,High
+New Mirror,3,Sequential Art,57.96,1,23,0.9736436761937362,High,Mid
+Bright Echo,5,Childrens,24.72,1,3,0.40475782988191,Mid,High
+Strange Door,4,Health,53.88,1,8,0.9038165326031148,High,High
+A Heart,3,Childrens,29.47,1,3,0.4860516857778539,Mid,Mid
+Last Sky And The Sea,4,Thriller,28.07,1,25,0.462091391408523,Mid,High
+Hidden Mirror In Winter,3,Thriller,36.88,1,25,0.6128701009755263,High,Mid
+Blue Son And Other Stories,4,Psychology,5.15,1,18,0.0698271435906212,Low,High
+Old Clock Of Lost Souls,2,Horror,36.71,1,10,0.6099606366592504,High,Low
+Old House In The Dark,4,Psychology,40.11,1,18,0.6681499229847682,High,High
+Red River,5,Food And Drink,19.26,0,7,0.3113126818415198,Mid,High
+Silent Tower Of Shadows,5,Food And Drink,28.36,1,7,0.4670545952421702,Mid,High
+Last Fire,4,Travel,27.68,0,26,0.4554167379770666,Mid,High
+First Desert,5,Business,29.82,1,2,0.4920417593701866,Mid,High
+Lost Gate,4,Self Help,2.78,1,22,0.0292657881225397,Low,High
+Hidden Forest And The Sea,4,Sequential Art,53.74,1,23,0.9014205031661818,High,High
+First City,5,Business,10.38,1,2,0.15933595755605,Low,High
+A Clock,5,Science,12.49,1,20,0.1954475440698271,Low,High
+Dark Desert,3,Sport,33.78,1,24,0.5598151634434366,Mid,Mid
+Bright Gate Of The Ages,4,Self Help,50.58,0,22,0.8473386958754064,High,High
+Red King And Other Stories,3,Romance,29.96,1,19,0.4944377888071197,Mid,Mid
+Hidden Son At War,3,Philosophy,10.46,0,16,0.1607051172342974,Low,Mid
+Blue Land At War,2,Business,21.21,1,2,0.344685948998802,Mid,Low
+Frozen River In Bloom,4,Young Adult,6.6,0,27,0.0946431627588567,Low,High
+Frozen Son,5,Nonfiction,19.98,0,14,0.3236351189457471,Mid,High
+New Voice Beyond The Veil,5,Food And Drink,33.14,0,7,0.5488618860174568,Mid,High
+Ancient Desert Of Lost Souls,4,Music,2.08,1,12,0.0172856409378743,Low,High
+Broken Ghost Of The Ages,4,Science Fiction,7.52,1,21,0.1103884990587027,Low,High
+The Star,5,Mystery,6.46,1,13,0.0922471333219236,Low,High
+Broken World,4,Thriller,10.36,0,25,0.1589936676364881,Low,High
+Strange City In Bloom,4,Humor,7.0,1,11,0.1014889611500941,Low,High
+Red Ghost,4,Science,29.98,1,20,0.4947800787266815,Mid,High
+A City Of The Ages,1,Science,2.77,1,20,0.0290946431627588,Low,Low
+Silent Dream At Dawn,2,Travel,5.37,1,26,0.0735923327058018,Low,Low
+Burning Forest,3,Sequential Art,54.91,1,23,0.9214444634605512,High,Mid
+Little Heart,5,Thriller,14.45,1,25,0.2289919561868903,Low,High
+Little Desert And Other Stories,4,Sequential Art,11.23,0,23,0.1738832791374294,Low,High
+Broken Bridge Under Glass,1,Business,19.24,0,2,0.3109703919219579,Mid,Low
+The Island Of Truth,4,Childrens,52.27,1,3,0.8762621940783845,High,High
+Old Mind Of Lost Souls,4,Self Help,29.06,1,22,0.4790347424268356,Mid,High
+Strange Window,4,Crime,48.12,1,5,0.8052370357692966,High,High
+The Gate,5,Historical Fiction,17.53,0,9,0.2817046037994181,Mid,High
+Long Heart,3,Historical Fiction,16.31,1,9,0.2608249187061441,Mid,Mid
+Blue Mountain At Midnight,5,Art,40.64,1,0,0.6772206058531577,High,High
+Blue Star At War,2,Crime,20.29,1,5,0.328940612698956,Mid,Low
+Burning Clock,3,Childrens,13.03,1,3,0.2046893718979976,Low,Mid
+Bright Mirror And Other Stories,4,Childrens,36.79,1,3,0.6113297963374978,High,High
+Last Bridge Under Glass,4,Biography,15.8,1,1,0.2520965257573165,Mid,High
+Ancient Star Of Destiny,4,Sequential Art,1.56,1,23,0.0083861030292657,Low,High
+Old Son Of The North,4,Science Fiction,5.49,1,21,0.075646072223173,Low,High
+Day Fire,3,Science Fiction,14.58,0,21,0.2312168406640424,Low,Mid
+First Garden,4,Self Help,16.03,1,22,0.2560328598322779,Mid,High
+The Forest Of Shadows,1,Art,4.15,0,0,0.0527126476125278,Low,Low
+Burning Path Of Forgotten Times,5,Thriller,26.03,1,25,0.4271778196132124,Mid,High
+Golden Queen,4,Nonfiction,20.97,1,14,0.3405784699640596,Mid,High
+Night Heart And Other Stories,4,Poetry,3.64,1,17,0.0439842546637001,Low,High
+Hollow Clock Under Glass,5,Poetry,18.04,0,17,0.2904329967482458,Mid,High
+Glass Tower,1,Classics,13.19,1,4,0.2074276912544925,Low,Low
+Day Mountain And Other Stories,5,Poetry,47.2,1,17,0.7894916994694507,High,High
+Broken Mountain At Midnight,4,Sequential Art,28.88,1,23,0.4759541331507787,Mid,High
+Lost Forest In Bloom,5,Psychology,2.11,1,18,0.0177990758172171,Low,High
+Long Ocean Of Destiny,4,Nonfiction,8.65,0,14,0.1297278795139483,Low,High
+Golden Road Of Lies,4,Food And Drink,54.39,1,7,0.9125449255519426,High,High
+Frozen Shadow Of Lies,5,Travel,6.11,1,26,0.0862570597295909,Low,High
+Bright Gate And The Sea,4,Sport,3.3,0,24,0.0381653260311483,Low,High
+Bright Dream Of Truth,5,Romance,10.47,0,19,0.1608762621940784,Low,High
+Day Road,4,,26.69,1,28,0.4384733869587541,Mid,High
+Strange Voice Between Worlds,2,Philosophy,42.55,0,16,0.7099092931713161,High,Low
+Last Forest In Winter,4,Poetry,33.92,1,17,0.5622111928803697,Mid,High
+Secret Queen Of Forgotten Times,4,Historical Fiction,7.23,0,9,0.1054252952250556,Low,High
+Little Soul,3,,12.87,1,28,0.2019510525415026,Low,Mid
+Bright Heart,5,Romance,12.62,0,19,0.1976724285469793,Low,High
+Bright Road,5,Romance,37.75,1,19,0.6277597124764676,High,High
+The Window,4,Romance,24.52,1,19,0.4013349306862913,Mid,High
+A Island,5,Philosophy,7.71,1,16,0.1136402532945404,Low,High
+Dark Voice Of Truth,3,Romance,21.5,1,19,0.3496491528324491,Mid,Mid
+Burning Dream And Other Stories,5,Crime,13.43,1,5,0.211535170289235,Low,High
+Red Ocean,4,Romance,16.71,1,19,0.2676707170973815,Mid,High
+Strange Fire,4,Fantasy,45.57,1,6,0.7615950710251583,High,High
+Wild Garden,3,Music,12.84,1,12,0.2014376176621598,Low,Mid
+Old King,4,Crime,11.45,1,5,0.1776484682526099,Low,High
+Frozen Star Of Lies,3,Romance,20.44,1,19,0.3315077870956701,Mid,Mid
+Last Soul Of Shadows,4,Psychology,15.91,1,18,0.2539791203149067,Mid,High
+Lost Ocean,1,Fantasy,22.6,0,6,0.3684750984083519,Mid,Low
+Glass House Beyond The Veil,5,Science Fiction,29.19,1,21,0.4812596269039877,Mid,High
+New Bridge And The Sea,4,Science Fiction,7.1,0,21,0.1032004107479034,Low,High
+Frozen Door,2,Philosophy,43.73,0,16,0.7301043984254664,High,Low
+Hidden Window Of Truth,5,Horror,26.27,0,10,0.4312852986479548,Mid,High
+Ancient Path,5,Health,9.32,0,8,0.1411945918192709,Low,High
+Bright Star And Stars,4,Food And Drink,1.87,1,7,0.0136915967824747,Low,High
+Silent House,5,Classics,22.28,1,4,0.362998459695362,Mid,High
+Last Fire Of Shadows,4,Biography,56.83,1,1,0.9543042957384904,High,High
+Burning King,5,Parenting,6.27,1,15,0.0889953790860859,Low,High
+Big Island,4,Psychology,6.08,0,18,0.0857436248502481,Low,High
+Lost Light,5,Health,29.77,0,8,0.4911860345712819,Mid,High
+Lost Door,5,Parenting,23.75,1,15,0.3881567687831593,Mid,High
+Hollow Tower,3,Childrens,31.7,0,3,0.5242170118090023,Mid,Mid
+Day Land At Dawn,3,Science,36.3,0,20,0.602943693308232,High,Mid
+Last Path,3,,23.75,1,28,0.3881567687831593,Mid,Mid
+A King Between Worlds,5,Poetry,1.39,1,17,0.0054766387129898,Low,High
+Blue Clock In Winter,4,Sequential Art,1.07,0,23,0.0,Low,High
+Wild Son,3,Travel,4.34,1,26,0.0559644018483655,Low,Mid
+Broken Light,4,Mystery,6.83,0,13,0.0985794968338182,Low,High
+Frozen Heart,4,Self Help,30.58,1,22,0.5050487763135375,Mid,High
+Frozen Bridge,1,Young Adult,1.59,0,27,0.0088995379086085,Low,Low
+Frozen Mirror,5,Health,17.49,1,8,0.2810200239602943,Mid,High
+Silent World And The Sea,4,Nonfiction,16.58,1,14,0.2654458326202293,Mid,High
+Big Path,4,Food And Drink,7.21,0,7,0.1050830053054937,Low,High
+Little Garden,4,Philosophy,18.2,1,16,0.2931713161047407,Mid,High
+Broken Mind,1,Humor,7.3,1,11,0.1066233099435221,Low,Low
+Red Desert,1,Fantasy,8.25,1,6,0.1228820811227109,Low,Low
+New Path Of The North,2,Young Adult,32.97,1,27,0.5459524217011809,Mid,Low
+Night River Of Shadows,5,Travel,50.94,1,26,0.8534999144275202,High,High
+Bright World,4,Art,38.24,1,0,0.6361458155057335,High,High
+First Queen Of Truth,5,Romance,28.6,1,19,0.4711620742769126,Mid,High
+Lost Son Of Lies,2,Science,3.31,1,20,0.0383364709909293,Low,Low
+Glass Mountain,5,Philosophy,9.75,1,16,0.1485538250898511,Low,High
+Silent Heart In Bloom,5,Historical Fiction,1.64,1,9,0.0097552627075132,Low,High
+Little City And Other Stories,4,Travel,4.43,1,26,0.0575047064863939,Low,High
+First Clock And Stars,2,Food And Drink,34.76,1,7,0.5765873695019681,Mid,Low
+Broken Bridge,3,Classics,5.06,1,4,0.0682868389525928,Low,Mid
+Red Star Of The Ages,3,Sequential Art,32.58,1,23,0.5392777682697244,Mid,Mid
+Old Soul,4,Travel,24.41,1,26,0.399452336128701,Mid,High
+Frozen King,2,Poetry,20.77,1,17,0.3371555707684409,Mid,Low
+New Dream,3,Fantasy,33.78,1,6,0.5598151634434366,Mid,Mid
+Lost Heart Of Lost Souls,2,Classics,33.63,1,4,0.5572479890467227,Mid,Low
+Wild Land In Bloom,4,Travel,5.64,1,26,0.078213246619887,Low,High
+Little City Of Forgotten Times,5,Philosophy,29.43,1,16,0.4853671059387301,Mid,High
+Lost Forest,2,Parenting,5.39,1,15,0.0739346226253636,Low,Low
+Glass Garden Of Lost Souls,4,Young Adult,22.54,1,27,0.3674482286496663,Mid,High
+Glass Ocean Of The Ages,3,Childrens,14.18,1,3,0.2243710422728051,Low,Mid
+Secret Soul Of Forgotten Times,2,Travel,34.6,0,26,0.5738490501454733,Mid,Low
+Burning Mountain,4,Classics,31.56,1,4,0.5218209823720691,Mid,High
+Broken Forest,3,Sport,2.4,1,24,0.0227622796508642,Low,Mid
+Silent Queen Of The North,4,Music,20.71,1,12,0.3361287010097553,Mid,High
+Glass House At Dawn,5,Thriller,13.87,1,25,0.2190655485195961,Low,High
+Blue House,4,Humor,24.09,0,11,0.3939756974157111,Mid,High
+Golden Mirror And Stars,4,Horror,15.28,1,10,0.2431969878487078,Mid,High
+Little King Of Lost Souls,2,Business,17.81,1,2,0.2864966626732843,Mid,Low
+Red Echo In Bloom,3,Mystery,4.31,1,13,0.0554509669690227,Low,Mid
+Burning Echo Of Shadows,4,Self Help,2.87,1,22,0.0308060927605682,Low,High
+Secret Gate Of The Ages,3,Sequential Art,37.05,1,23,0.6157795652918021,High,Mid
+Strange Land,2,Art,8.28,1,0,0.1233955160020537,Low,Low
+Bright Garden Of Lost Souls,4,Thriller,7.47,1,25,0.109532774259798,Low,High
+Old River,4,Self Help,32.88,1,22,0.5444121170631525,Mid,High
+Little Queen,4,Poetry,16.6,1,17,0.2657881225397913,Mid,High
+Strange King Between Worlds,1,Science,5.18,1,20,0.070340578469964,Low,Low
+Night Light,5,Crime,10.24,0,5,0.1569399281191169,Low,High
+New House Of Lies,4,Childrens,4.28,1,3,0.0549375320896799,Low,High
+Ancient Star,5,Food And Drink,32.53,1,7,0.5384220434708198,Mid,High
+Old Window In The Dark,4,Art,51.78,1,0,0.8678760910491187,High,High
+Frozen Gate Between Worlds,5,Travel,7.48,1,26,0.1097039192195789,Low,High
+Golden Garden,5,Science Fiction,29.49,1,21,0.4863939756974157,Mid,High
+Secret Forest Of The Ages,5,Poetry,44.52,1,17,0.7436248502481603,High,High
+Last Clock And Stars,3,Young Adult,8.88,1,27,0.1336642135889098,Low,Mid
+First Path,3,Business,26.01,1,2,0.4268355296936506,Mid,Mid
+Hollow World And The Sea,2,Horror,32.79,1,10,0.5428718124251241,Mid,Low
+New Clock Of Destiny,4,Mystery,1.23,1,13,0.0027383193564949,Low,High
+First Window,4,Fantasy,9.68,1,6,0.1473558103713846,Low,High
+Long Star,3,Parenting,51.34,1,15,0.8603457128187576,High,Mid
+A Road Of Truth,5,Music,34.55,0,12,0.5729933253465685,Mid,High
+Old Light Under Glass,3,Science Fiction,31.99,1,21,0.5291802156426493,Mid,Mid
+Burning Mountain And The Sea,2,Historical Fiction,2.06,1,9,0.0169433510183125,Low,Low
+Little Desert Beyond The Veil,3,Music,18.71,1,12,0.3018997090535684,Mid,Mid
+Lost Mountain,4,,16.79,1,28,0.2690398767756289,Mid,High
+First Ghost And Other Stories,4,Childrens,6.33,1,3,0.0900222488447715,Low,High
+First Echo Of Truth,3,Self Help,9.75,1,22,0.1485538250898511,Low,Mid
+Red Ghost And Stars,3,Classics,59.36,0,4,0.997603970563067,High,Mid
+Day Voice,4,Parenting,43.15,1,15,0.7201779907581721,High,High
+Strange Window And Other Stories,5,Mystery,23.77,0,13,0.3884990587027212,Mid,High
+Secret Shadow Between Worlds,4,Biography,36.85,1,1,0.6123566660961836,High,High
+Burning Queen And The Sea,5,Parenting,16.7,1,15,0.2674995721376005,Mid,High
+Little King And Stars,4,Nonfiction,4.62,1,14,0.0607564607222317,Low,High
+Day Bridge In Bloom,4,Parenting,1.34,0,15,0.0046209139140852,Low,High
+Lost Soul,5,Classics,16.95,1,4,0.2717781961321239,Mid,High
+The Heart At Dawn,3,Crime,3.24,1,5,0.0371384562724627,Low,Mid
+Little Son,4,Crime,9.29,1,5,0.1406811569399281,Low,High
+Dark Star,4,Health,3.76,1,8,0.0460379941810713,Low,High
+Day King And The Sea,5,Self Help,52.65,1,22,0.8827657025500599,High,High
+Blue Dream,2,Parenting,9.35,1,15,0.1417080266986137,Low,Low
+Silent Fire,2,Travel,7.31,1,26,0.1067944549033031,Low,Low
+Strange Path,4,Classics,25.22,1,4,0.4133150778709567,Mid,High
+Night Mountain At Midnight,5,Sequential Art,11.33,1,23,0.1755947287352387,Low,High
+Bright Garden Of Lies,3,Humor,8.54,1,11,0.127845284956358,Low,Mid
+Big Sky,5,Sequential Art,56.68,1,23,0.9517371213417766,High,High
+Frozen King In Bloom,3,Philosophy,7.33,1,16,0.1071367448228649,Low,Mid
+Night Bridge And Stars,1,Humor,29.62,1,11,0.4886188601745679,Mid,Low
+Hidden Son Of The North,3,Biography,8.66,1,1,0.1298990244737292,Low,Mid
+A Sky Beyond The Veil,2,Mystery,15.01,1,13,0.2385760739346226,Mid,Low
+Silent Desert,3,Self Help,13.65,1,22,0.2153003594044155,Low,Mid
+First Shadow Between Worlds,2,Poetry,22.35,0,17,0.3641964744138286,Mid,Low
+Big Light,1,Humor,29.45,1,11,0.485709395858292,Mid,Low
+Dark Sky,4,Fantasy,14.49,1,6,0.229676536026014,Low,High
+New Path Of Destiny,5,Health,27.14,1,8,0.4461749101488961,Mid,High
+Broken World Of Truth,5,Sport,6.06,0,24,0.0854013349306862,Low,High
+Silent Clock Of Truth,4,Mystery,4.02,1,13,0.0504877631353756,Low,High
+Frozen Queen Under Glass,4,Science Fiction,16.67,0,21,0.2669861372582578,Mid,High
+First Forest,5,,9.57,1,28,0.1454732158137943,Low,High
+Lost Road,4,Self Help,18.34,1,22,0.2955673455416738,Mid,High
+The Heart Of Forgotten Times,2,Sport,16.54,1,24,0.2647612527811056,Mid,Low
+Glass House In The Dark,3,Childrens,11.08,1,3,0.1713161047407154,Low,Mid
+Silent Storm Of Lies,2,Poetry,31.9,1,17,0.5276399110046209,Mid,Low
+Night Road Of Destiny,4,Sequential Art,17.08,1,23,0.2740030806092761,Mid,High
+Burning Desert,5,Childrens,22.45,1,3,0.3659079240116379,Mid,High
+Big Shadow,5,Biography,31.64,1,1,0.5231901420503167,Mid,High
+Frozen Sky,4,Horror,2.69,1,10,0.0277254834845113,Low,High
+Dark Door Of Shadows,4,Science,32.13,0,20,0.5315762450795825,Mid,High
+Blue Ocean At Dawn,5,Mystery,26.0,1,13,0.4266643847338696,Mid,High
+Frozen Storm,4,Science,37.1,1,20,0.6166352900907068,High,High
+Little Tower Of Truth,5,Health,1.6,1,8,0.0090706828683895,Low,High
+The Ghost At Dawn,3,Self Help,4.92,1,22,0.0658908095156597,Low,Mid
+First Fire Of Truth,3,,10.0,0,28,0.1528324490843745,Low,Mid
+Day Soul Of The North,5,Self Help,18.6,0,22,0.3000171144959782,Mid,High
+Secret Island,5,Humor,28.14,0,11,0.4632894061269896,Mid,High
+Broken Star Under Glass,5,Self Help,19.73,1,22,0.3193564949512237,Mid,High
+Night Star In Bloom,5,,48.55,1,28,0.8125962690398768,High,High
+Burning Light Of Lost Souls,3,Health,10.86,1,8,0.1675509156255348,Low,Mid
+Hollow Son Of The North,3,Philosophy,32.79,1,16,0.5428718124251241,Mid,Mid
+Hollow Path,1,Crime,32.02,1,5,0.5296936505219922,Mid,Low
+New Storm At Midnight,2,Music,34.65,1,12,0.5747047749443779,Mid,Low
+First World And The Sea,3,Art,49.45,1,0,0.8279993154201609,High,Mid
+New Clock In The Dark,3,Philosophy,17.03,1,16,0.2731473558103714,Mid,Mid
+Golden Path,1,Fantasy,38.84,1,6,0.6464145130925895,High,Low
+Hidden Sky,4,Horror,17.31,0,10,0.2779394146842375,Mid,High
+Day Window,3,Poetry,4.69,1,17,0.0619544754406982,Low,Mid
+Night Gate In Bloom,4,Childrens,45.47,1,3,0.759883621427349,High,High
+Dark King Of Lies,4,Sport,34.66,1,24,0.5748759199041588,Mid,High
+Hidden Mirror,2,Thriller,31.45,1,25,0.5199383878144789,Mid,Low
+Dark Ghost And Other Stories,5,Business,35.31,1,2,0.5860003422899196,High,High
+Old Sky In Bloom,2,Sequential Art,8.5,1,23,0.1271607051172343,Low,Low
+A Window,4,Romance,22.92,1,19,0.3739517371213418,Mid,High
+Night City,3,Nonfiction,7.88,0,14,0.1165497176108163,Low,Mid
+Long Voice,4,Thriller,7.18,1,25,0.1045695704261509,Low,High
+A Land Of Truth,4,Travel,11.93,1,26,0.1858634263220948,Low,High
+Silent Star Of The Ages,3,Health,3.89,0,8,0.0482628786582235,Low,Mid
+Secret Shadow At War,1,Nonfiction,12.27,1,14,0.1916823549546466,Low,Low
+New Path,4,Fantasy,4.87,1,6,0.065035084716755,Low,High
+Hidden Light Between Worlds,5,Historical Fiction,28.21,1,9,0.4644874208454562,Mid,High
+First King,4,Historical Fiction,43.58,1,9,0.7275372240287523,High,High
+Night Land,5,Horror,16.95,0,10,0.2717781961321239,Mid,High
+Big Heart Between Worlds,3,Self Help,32.74,1,22,0.5420160876262194,Mid,Mid
+Little River Of The Ages,2,Sport,23.26,0,24,0.3797706657538936,Mid,Low
+Long Light,3,Parenting,5.66,1,15,0.0785555365394489,Low,Mid
+Hidden Mind And Stars,5,Sequential Art,10.47,1,23,0.1608762621940784,Low,High
+Dark House,4,Travel,23.67,0,26,0.3867876091049119,Mid,High
+Silent King,4,Childrens,11.28,1,3,0.1747390039363341,Low,High
+Little Ocean At War,4,Historical Fiction,2.51,1,9,0.0246448742084545,Low,High
+Golden Clock Of The Ages,4,Parenting,6.89,1,15,0.0996063665925038,Low,High
+Last Land At Midnight,2,Travel,3.78,1,26,0.0463802841006332,Low,Low
+Dark Land,2,Crime,4.24,1,5,0.0542529522505562,Low,Low
+A Path,3,Psychology,30.16,1,18,0.4978606880027383,Mid,Mid
+Long Desert Of Truth,5,Self Help,6.61,1,22,0.0948143077186376,Low,High
+Little Door,4,Parenting,37.59,1,15,0.6250213931199727,High,High
+Frozen Soul In Winter,5,Music,6.76,1,12,0.0973814821153517,Low,High
+Frozen Star Between Worlds,5,Psychology,27.36,1,18,0.4499400992640767,Mid,High
+Lost Fire At War,1,Historical Fiction,24.39,1,9,0.3991100462091392,Mid,Low
+Golden Garden And Other Stories,3,Philosophy,23.88,1,16,0.3903816532603115,Mid,Mid
+Hollow City,1,Thriller,54.79,0,25,0.91939072394318,High,Low
+Ancient Path And The Sea,2,Parenting,31.44,1,15,0.519767242854698,Mid,Low
+Glass King,5,Science,23.29,1,20,0.3802841006332363,Mid,High
+Big Land,1,Music,23.66,1,12,0.3866164641451309,Mid,Low
+Silent Shadow,4,Psychology,22.69,1,18,0.3700154030463803,Mid,High
+Blue Tower In Winter,4,Thriller,31.86,1,25,0.5269553311654972,Mid,High
+Hidden Path In Winter,4,Parenting,28.89,1,15,0.4761252781105597,Mid,High
+Big Queen And Other Stories,5,Travel,1.18,1,26,0.0018825945575902,Low,High
+Bright Door Of Forgotten Times,5,Romance,30.07,1,19,0.49632038336471,Mid,High
+Glass Storm And Other Stories,3,Poetry,42.19,1,17,0.7037480746192024,High,Mid
+Red Fire,3,Crime,56.75,1,5,0.952935136060243,High,Mid
+Strange Mirror Of The Ages,4,Travel,34.25,1,26,0.5678589765531405,Mid,High
+Silent Ocean,4,Classics,3.15,0,4,0.0355981516344343,Low,High
+Secret Star Of Truth,4,Nonfiction,48.02,1,14,0.8035255861714874,High,High
+Hidden Heart,3,Travel,34.93,1,26,0.579496833818244,Mid,Mid
+Little Forest And Stars,5,Poetry,25.8,0,17,0.4232414855382509,Mid,High
+Long World,3,Philosophy,39.18,1,16,0.6522334417251412,High,Mid
+Frozen Garden In The Dark,2,Science,34.52,0,20,0.5724798904672258,Mid,Low
+Strange Road At War,5,Science Fiction,16.45,1,21,0.2632209481430772,Mid,High
+Frozen Tower,4,Science,17.73,1,20,0.2851275029950368,Mid,High
+Big Mind Of Destiny,5,Art,1.58,1,0,0.0087283929488276,Low,High
+Hollow Soul,5,Philosophy,3.58,1,16,0.0429573849050145,Low,High
+A Fire And Other Stories,3,Science Fiction,2.37,1,21,0.0222488447715214,Low,Mid
+Last Path Of The Ages,4,Business,10.23,1,2,0.1567687831593359,Low,High
+Silent Road,3,Nonfiction,31.8,0,14,0.5259284614068116,Mid,Mid
+Blue World At Dawn,4,Philosophy,38.5,0,16,0.6405955844600377,High,High
+The Land In Bloom,4,Humor,48.79,1,11,0.8167037480746192,High,High
+Broken Path,4,Sport,8.03,0,24,0.1191168920075303,Low,High
+Wild Shadow At Dawn,5,Humor,53.4,1,11,0.89560157453363,High,High
+Night Storm,4,Young Adult,33.36,1,27,0.5526270751326373,Mid,High
+Little Desert Of Forgotten Times,4,Humor,10.15,0,11,0.1553996234810885,Low,High
+Broken Island And The Sea,5,Music,32.64,1,12,0.5403046380284101,Mid,High
+Silent Mind At Midnight,3,,24.63,1,28,0.4032175252438816,Mid,Mid
+A Shadow At Dawn,4,Romance,9.01,1,19,0.1358890980660619,Low,High
+Old City Of Shadows,3,Science Fiction,24.63,1,21,0.4032175252438816,Mid,Mid
+New Land,4,Crime,16.38,1,5,0.2620229334246106,Mid,High
+Big Queen At War,3,Fantasy,32.56,1,6,0.5389354783501626,Mid,Mid
+Strange Road In The Dark,4,Sport,23.58,1,24,0.3852473044668835,Mid,High
+Old Island,3,Mystery,12.26,1,13,0.1915112099948656,Low,Mid
+Strange Son At War,5,Biography,3.85,1,1,0.0475782988190997,Low,High
+Blue Star,3,Parenting,13.09,1,15,0.2057162416566832,Low,Mid
+Dark Ocean,4,Science Fiction,45.02,0,21,0.752182098237207,High,High
+Silent World Of The Ages,4,Health,15.67,1,8,0.2498716412801643,Mid,High
+Broken Road Of Truth,5,Biography,6.53,1,1,0.0934451480403902,Low,High
+Blue Fire And The Sea,5,Self Help,9.49,1,22,0.1441040561355468,Low,High
+Blue Heart Of Lost Souls,5,Biography,28.88,1,1,0.4759541331507787,Mid,High
+Long Bridge Of Destiny,2,Music,9.87,1,12,0.1506075646072223,Low,Low
+Wild Gate,3,Science,6.59,1,20,0.0944720177990758,Low,Mid
+Hidden Star,4,Crime,18.99,1,5,0.3066917679274345,Mid,High
+Night Voice In Bloom,3,Health,11.7,1,8,0.1819270922471333,Low,Mid
+Day Sky,5,Food And Drink,4.68,1,7,0.0617833304809173,Low,High
+First Mind,3,Poetry,2.84,1,17,0.0302926578812253,Low,Mid
+First Ghost,5,Nonfiction,12.28,0,14,0.1918534999144275,Low,High
+Hollow Voice Of Shadows,4,Biography,28.81,1,1,0.4747561184323122,Mid,High
+Strange Fire Of Forgotten Times,1,Self Help,13.14,1,22,0.2065719664555879,Low,Low
+Frozen Path,4,Psychology,16.57,0,18,0.2652746876604484,Mid,High
+Red Queen In Bloom,5,Poetry,3.27,1,17,0.0376518911518055,Low,High
+Last Sky,4,Music,6.56,1,12,0.093958582919733,Low,High
+Glass Gate And Other Stories,2,Classics,26.82,0,4,0.4406982714359063,Mid,Low
+Strange Echo Of The North,3,Art,5.31,1,0,0.0725654629471162,Low,Mid
+Strange Road Of The North,4,Sequential Art,7.03,1,23,0.1020023960294369,Low,High
+Strange Son,4,Horror,40.51,1,10,0.6749957213760055,High,High
+Hollow Gate In The Dark,5,Young Adult,5.05,1,27,0.0681156939928119,Low,High
+Red Queen,4,Nonfiction,10.76,1,14,0.1658394660277255,Low,High
+Broken House,5,Crime,46.82,1,5,0.7829881909977752,High,High
+Strange Island,4,Music,13.43,1,12,0.211535170289235,Low,High
+Silent Desert Under Glass,3,Nonfiction,28.82,1,14,0.4749272633920932,Mid,Mid
+Big Heart Of Lies,3,Historical Fiction,8.51,1,9,0.1273318500770152,Low,Mid
+Night Tower Of Destiny,3,Parenting,15.79,1,15,0.2519253807975355,Mid,Mid
+Strange Soul,3,Classics,48.86,1,4,0.8179017627930858,High,Mid
+The Land,5,Horror,27.4,0,10,0.4506246791032004,Mid,High
+Big World In Winter,3,Food And Drink,5.51,1,7,0.0759883621427349,Low,Mid
+A Mirror,2,Young Adult,51.45,1,27,0.8622283073763478,High,Low
+Dark Road Of The Ages,4,Philosophy,31.02,0,16,0.5125791545438987,Mid,High
+Burning Garden Of Forgotten Times,1,Sport,5.25,1,24,0.0715385931884306,Low,Low
+Hidden Mirror Between Worlds,4,Humor,11.49,1,11,0.1783330480917337,Low,High
+Big Son At Dawn,3,Nonfiction,5.73,1,14,0.0797535512579154,Low,Mid
+Red Mind In The Dark,4,Science,19.28,1,20,0.3116549717610817,Mid,High
+Burning Desert Of Lost Souls,4,Art,24.21,0,0,0.3960294369330824,Mid,High
+Blue Mountain In Bloom,4,Young Adult,39.32,1,27,0.6546294711620743,High,High
+Blue House In Bloom,2,Poetry,11.79,1,17,0.1834673968851617,Low,Low
+Day Tower In Bloom,2,Sport,12.01,1,24,0.1872325860003423,Low,Low
+Golden Mountain,5,Thriller,2.89,1,25,0.03114838268013,Low,High
+Hollow Island,3,Science Fiction,10.59,1,21,0.1629300017114496,Low,Mid
+Night City At Dawn,4,Self Help,17.92,1,22,0.2883792572308746,Mid,High
+A Forest In Winter,5,Health,5.81,1,8,0.0811227109361629,Low,High
+Blue Mirror At War,2,,22.77,1,28,0.3713845627246278,Mid,Low
+Glass Ghost,4,Poetry,47.12,1,17,0.7881225397912032,High,High
+Burning City,3,Sport,15.37,1,24,0.2447372924867362,Mid,Mid
+Golden Garden Under Glass,5,Science,40.64,1,20,0.6772206058531577,High,High
+Big Storm In Bloom,4,Romance,9.48,1,19,0.1439329111757659,Low,High
+Hidden Shadow,5,Parenting,33.18,1,15,0.5495464658565805,Mid,High
+Strange Dream,5,Science,57.0,1,20,0.9572137600547664,High,High
+Hollow Desert,2,Young Adult,11.67,1,27,0.1814136573677905,Low,Low
+Big City,5,Parenting,12.85,1,15,0.2016087626219408,Low,High
+Silent Mirror,5,Thriller,4.78,0,25,0.0634947800787266,Low,High
+Long World Beyond The Veil,4,Childrens,31.49,0,3,0.5206229676536026,Mid,High
+Little House Beyond The Veil,5,Classics,14.94,1,4,0.2373780592161561,Low,High
+Long King Of Shadows,3,Classics,13.87,1,4,0.2190655485195961,Low,Mid
+Wild Dream,5,Humor,23.27,1,11,0.3799418107136745,Mid,High
+Long Mountain,4,Parenting,29.67,1,15,0.4894745849734725,Mid,High
+Hollow Land At Dawn,4,Poetry,3.39,0,17,0.0397056306691768,Low,High
+Frozen Garden Of Shadows,5,Crime,9.77,1,5,0.148896115009413,Low,High
+Long World And Other Stories,1,Nonfiction,26.78,1,14,0.4400136915967825,Mid,Low
+Strange Desert And Other Stories,5,Science,3.08,0,20,0.0344001369159678,Low,High
+Blue Heart Of Lies,4,Fantasy,10.41,1,6,0.1598493924353928,Low,High
+Long Mind Of Truth,3,Sequential Art,6.31,1,23,0.0896799589252096,Low,Mid
+First Island,4,Young Adult,11.22,1,27,0.1737121341776485,Low,High
+Burning Path And Stars,4,Biography,17.59,1,1,0.2827314735581037,Mid,High
+New Storm Of The Ages,2,Mystery,53.44,1,13,0.8962861543727537,High,Low
+Bright Garden,4,Young Adult,1.95,1,27,0.0150607564607222,Low,High
+Day Star Of Destiny,3,Science,5.73,1,20,0.0797535512579154,Low,Mid
+Little Bridge And Other Stories,4,,36.4,1,28,0.6046551429060414,High,High
+Old Heart And The Sea,5,Science Fiction,1.44,0,21,0.0063323635118945,Low,High
+New Dream Of Shadows,5,Parenting,16.74,0,15,0.2681841519767243,Mid,High
+Silent Dream,5,Historical Fiction,15.5,1,9,0.2469621769638884,Mid,High
+Wild Echo In Winter,5,Sequential Art,51.92,1,23,0.8702721204860517,High,High
+The Echo At War,2,Health,25.41,1,8,0.4165668321067945,Mid,Low
+Red Mirror,4,Biography,20.45,0,1,0.331678932055451,Mid,High
+Strange Soul Of Forgotten Times,5,,18.43,1,28,0.2971076501797022,Mid,High
+Big Garden,2,Historical Fiction,10.87,1,9,0.1677220605853157,Low,Low
+Red Mirror And Other Stories,5,Science Fiction,17.64,1,21,0.2835871983570084,Mid,High
+Burning Bridge Between Worlds,5,Romance,44.8,1,19,0.7484169091220263,High,High
+The River And The Sea,4,Music,11.75,1,12,0.182782817046038,Low,High
+Red Fire Of Shadows,4,Art,19.87,1,0,0.3217525243881568,Mid,High
+First Son And Stars,4,Art,10.37,0,0,0.159164812596269,Low,High
+Long Window,2,Poetry,12.4,1,17,0.1939072394317987,Low,Low
+Ancient Shadow Of Destiny,2,Sequential Art,8.44,1,23,0.1261338353585487,Low,Low
+Night Fire Of Destiny,4,Parenting,20.64,1,15,0.3349306862912887,Mid,High
+Day Ghost Of The Ages,3,Psychology,8.78,1,18,0.1319527639911004,Low,Mid
+Lost Shadow,1,Philosophy,23.73,1,16,0.3878144788635975,Mid,Low
+Golden Queen In Bloom,1,Self Help,7.77,0,22,0.114667123053226,Low,Low
+Wild Desert Of Truth,5,Sport,7.61,1,24,0.1119288036967311,Low,High
+Blue Garden And Other Stories,1,Sequential Art,49.35,0,23,0.8262878658223516,High,Low
+Burning Echo In Bloom,2,Biography,16.03,1,1,0.2560328598322779,Mid,Low
+Long Mind Of Forgotten Times,4,Nonfiction,56.55,1,14,0.9495122368646244,High,High
+Secret Queen Between Worlds,4,Psychology,29.69,1,18,0.4898168748930344,Mid,High
+Day Clock,5,Crime,28.67,1,5,0.4723600889953792,Mid,High
+Bright Tower,5,Business,33.35,1,2,0.5524559301728564,Mid,High
+Last Ocean Under Glass,5,Classics,26.77,1,4,0.4398425466370015,Mid,High
+A Garden At Midnight,5,Parenting,9.47,1,15,0.1437617662159849,Low,High
+Last Window,4,Classics,7.35,1,4,0.1074790347424268,Low,High
+Golden Door Of Forgotten Times,2,Sequential Art,14.94,1,23,0.2373780592161561,Low,Low
+Old Ocean Of Destiny,2,Music,51.62,0,12,0.8651377716926236,High,Low
+Frozen World Under Glass,4,Health,19.52,1,8,0.3157624507958241,Mid,High
+Night Heart Under Glass,4,Historical Fiction,25.69,1,9,0.4213588909806607,Mid,High
+Day Mirror,5,Poetry,16.7,1,17,0.2674995721376005,Mid,High
+Red House Of The Ages,4,Nonfiction,56.76,1,14,0.953106281020024,High,High
+Secret City At War,3,Historical Fiction,27.65,1,9,0.4549033030977238,Mid,Mid
+New Storm,4,Young Adult,51.96,1,27,0.8709567003251755,High,High
+Bright Garden In Bloom,3,Horror,2.98,1,10,0.0326886873181584,Low,Mid
+A Shadow,4,Health,3.21,1,8,0.0366250213931199,Low,High
+Old Path Of The North,2,Parenting,4.79,1,15,0.0636659250385076,Low,Low
+Burning World Of Truth,5,Philosophy,6.86,0,16,0.099092931713161,Low,High
+Glass Gate Beyond The Veil,4,Sequential Art,1.74,0,23,0.0114667123053226,Low,High
+Night Path,3,Biography,36.08,1,1,0.5991785041930515,High,Mid
+Last River Beyond The Veil,4,Humor,11.46,1,11,0.1778196132123909,Low,High
+First Mirror,2,Childrens,23.72,1,3,0.3876433339038165,Mid,Low
+Hidden Soul Of The Ages,2,Business,17.73,1,2,0.2851275029950368,Mid,Low
+New Door At War,4,Horror,23.23,1,10,0.3792572308745508,Mid,High
+The Son Between Worlds,3,Childrens,49.79,1,3,0.8338182440527127,High,Mid
+Secret Land,3,Sport,16.96,1,24,0.2719493410919049,Mid,Mid
+Bright Mind Of Destiny,4,Health,10.67,1,8,0.1642991613896971,Low,High
+Old Garden Of Truth,5,Food And Drink,33.91,1,7,0.5620400479205887,Mid,High
+Night Mind,4,Art,38.46,1,0,0.639911004620914,High,High
+Glass Garden Between Worlds,3,Business,10.52,1,2,0.161731986992983,Low,Mid
+Last Clock And Other Stories,4,Travel,10.43,0,26,0.1601916823549546,Low,High
+Old Heart And Stars,4,Music,46.13,1,12,0.7711791887728907,High,High
+Secret Mind Of Lies,3,Romance,33.48,0,19,0.5546808146500085,Mid,Mid
+Last House In Bloom,4,Romance,3.87,0,19,0.0479205887386616,Low,High
+Burning Path Of Shadows,5,Sequential Art,26.3,1,23,0.4317987335272977,Mid,High
+Lost Fire,4,Mystery,16.85,1,13,0.2700667465343146,Mid,High
+Golden Mirror,5,Art,59.4,1,0,0.9982885504021908,High,High
+Big Mind,5,Parenting,6.22,0,15,0.0881396542871812,Low,High
+Hollow Tower In The Dark,4,Nonfiction,11.19,1,14,0.1731986992983056,Low,High
+Lost Garden,4,Health,14.06,1,8,0.2223173027554339,Low,High
+Silent Fire In Bloom,5,Sequential Art,12.65,0,23,0.1981858634263221,Low,High
+Secret Fire Between Worlds,5,Mystery,5.2,1,13,0.0706828683895259,Low,High
+Silent World Between Worlds,2,Mystery,14.92,1,13,0.2370357692965942,Low,Low
+Little Clock At Midnight,4,Self Help,39.07,0,22,0.650350847167551,High,High
+Golden Mind And The Sea,3,Historical Fiction,47.85,1,9,0.8006161218552115,High,Mid
+Red Door,4,Romance,48.97,0,19,0.819784357350676,High,High
+Last Shadow Of The North,3,Self Help,12.44,1,22,0.1945918192709224,Low,Mid
+The Dream,4,,19.2,1,28,0.3102858120828342,Mid,High
+Bright Dream Of The Ages,5,Humor,5.92,0,11,0.0830053054937532,Low,High
+Silent Land At War,4,Childrens,12.47,1,3,0.1951052541502653,Low,High
+Frozen Gate,2,Crime,8.06,1,5,0.1196303268868732,Low,Low
+Silent Soul In The Dark,4,Young Adult,11.66,1,27,0.1812425124080096,Low,High
+Blue Fire Of Truth,4,Business,7.4,0,2,0.1083347595413315,Low,High
+Big Mountain,4,Poetry,33.51,0,17,0.5551942495293514,Mid,High
+Day Dream,4,Thriller,10.99,1,25,0.169775800102687,Low,High
+Secret King Of Lost Souls,2,Biography,24.79,1,1,0.4059558446003765,Mid,Low
+Secret City Under Glass,4,Food And Drink,9.71,1,7,0.1478692452507274,Low,High
+Hidden Path Of The North,3,Sport,13.04,1,24,0.2048605168577785,Low,Mid
+Day Tower,4,Poetry,3.48,0,17,0.0412459353072052,Low,High
+Blue Ghost At Midnight,4,Humor,26.44,1,11,0.4341947629642307,Mid,High
+Day Soul Of Shadows,2,Business,22.33,1,2,0.3638541844942666,Mid,Low
+First Soul In The Dark,2,Self Help,4.28,1,22,0.0549375320896799,Low,Low
+Day Star,2,Humor,19.12,1,11,0.3089166524045867,Mid,Low
+First Mirror Of Truth,5,Science,4.71,0,20,0.0622967653602601,Low,High
+Burning Sky Of Forgotten Times,4,Science Fiction,21.95,1,21,0.3573506760225912,Mid,High
+Red Mirror Of Forgotten Times,4,Food And Drink,32.62,1,7,0.5399623481088481,Mid,High
+Ancient Bridge,4,Philosophy,45.84,1,16,0.7662159849392436,High,High
+Lost Echo In The Dark,5,Business,31.92,1,2,0.5279822009241828,Mid,High
+Broken Dream,3,Mystery,26.2,1,13,0.4300872839294883,Mid,Mid
+Golden Desert At Dawn,5,Philosophy,15.4,1,16,0.2452507273660791,Mid,High
+First Mind Of Truth,5,Poetry,17.24,1,17,0.276741399965771,Mid,High
+Golden Tower In Bloom,4,Historical Fiction,14.28,1,9,0.2260824918706144,Low,High
+Lost Mind And The Sea,3,Science,35.87,1,20,0.5955844600376519,High,Mid
+Golden Fire,5,Philosophy,12.37,0,16,0.1933938045524559,Low,High
+Day Ocean,5,Science,13.03,1,20,0.2046893718979976,Low,High
+Bright House,5,Science Fiction,23.26,0,21,0.3797706657538936,Mid,High
+Lost Road Of Shadows,4,Business,4.49,1,2,0.0585315762450795,Low,High
+First Voice In Winter,3,Biography,20.64,1,1,0.3349306862912887,Mid,Mid
+Old Storm,5,Mystery,33.14,1,13,0.5488618860174568,Mid,High
+First Ocean,3,Self Help,25.52,0,22,0.4184494266643848,Mid,Mid
+Hidden Mirror Of Forgotten Times,4,Travel,7.04,0,26,0.1021735409892178,Low,High
+Silent Queen Of Destiny,5,Travel,7.31,1,26,0.1067944549033031,Low,High
+Glass Voice Under Glass,3,Psychology,6.93,1,18,0.1002909464316275,Low,Mid
+Secret Soul At War,4,Parenting,4.55,1,15,0.0595584460037651,Low,High
+Strange House Of Forgotten Times,4,Horror,38.3,1,10,0.637172685264419,High,High
+Lost World Of Forgotten Times,3,Crime,13.64,0,5,0.2151292144446346,Low,Mid
+Silent Voice Of The North,5,Sequential Art,50.92,1,23,0.8531576245079583,High,High
+Silent Bridge Of The North,4,Historical Fiction,24.16,1,9,0.3951737121341777,Mid,High
+Blue Window Of Lost Souls,3,Science,26.67,1,20,0.4381310970391923,Mid,Mid
+Ancient Clock Of Forgotten Times,4,Food And Drink,1.61,0,7,0.0092418278281704,Low,High
+Bright Star,1,Health,16.11,1,8,0.2574020195105254,Mid,Low
+Glass Garden,4,Sequential Art,38.85,1,23,0.6465856580523704,High,High
+New Shadow,5,Fantasy,32.71,1,6,0.5415026527468766,Mid,High
+New Window In The Dark,1,Science Fiction,7.49,1,21,0.1098750641793599,Low,Low
+Wild Mountain,2,Thriller,34.68,1,25,0.5752182098237207,Mid,Low
+Strange River Of Lost Souls,4,Fantasy,7.51,1,6,0.1102173540989217,Low,High
+The Dream Beyond The Veil,5,Horror,23.33,1,10,0.3809686804723601,Mid,High
+Bright Ocean,5,,2.1,1,28,0.0176279308574362,Low,High
+Little Clock Under Glass,4,Health,21.06,1,8,0.342118774602088,Mid,High
+Ancient City Of The Ages,1,Health,19.84,1,8,0.321239089508814,Mid,Low
+Day Garden,4,Fantasy,56.22,1,6,0.9438644531918536,High,High
+Secret Dream And The Sea,4,Classics,5.03,1,4,0.06777340407325,Low,High
+Red Bridge,4,Travel,6.84,1,26,0.0987506417935991,Low,High
+Silent Garden,2,Crime,18.13,0,5,0.2919733013862742,Mid,Low
+Strange Garden And The Sea,3,Biography,12.59,1,1,0.1971589936676365,Low,Mid
+Golden Heart Of Lies,5,Sequential Art,3.12,1,23,0.0350847167550915,Low,High
+Long Bridge At Midnight,5,Fantasy,37.55,1,6,0.6243368132808489,High,High
+Night Door Beyond The Veil,4,Sequential Art,27.94,0,23,0.4598665069313709,Mid,High
+Frozen Road,4,Nonfiction,3.4,1,14,0.0398767756289577,Low,High
+Frozen Island Between Worlds,5,,6.73,1,28,0.0968680472360089,Low,High
+Lost Road Of Lost Souls,2,Science Fiction,14.75,1,21,0.2341263049803183,Low,Low
+Old Garden Of Lost Souls,4,Travel,32.47,1,26,0.5373951737121342,Mid,High
+New Light Beyond The Veil,3,Philosophy,51.3,1,16,0.8596611329796338,High,Mid
+Blue Mountain,3,Business,48.01,1,2,0.8033544412117063,High,Mid
+Bright Gate Between Worlds,5,Science,37.76,1,20,0.6279308574362484,High,High
+Little Dream In Bloom,1,Crime,4.31,1,5,0.0554509669690227,Low,Low
+Glass Storm,4,Travel,17.8,1,26,0.2863255177135034,Mid,High
+Frozen Mind In Winter,4,Parenting,2.29,1,15,0.020879685093274,Low,High
+Day Fire Under Glass,3,Health,23.8,0,8,0.3890124935820641,Mid,Mid
+Lost World In Winter,4,Parenting,24.11,1,15,0.394317987335273,Mid,High
+Glass Queen,4,Self Help,3.15,1,22,0.0355981516344343,Low,High
+Lost Queen,5,Travel,12.47,1,26,0.1951052541502653,Low,High
+Old Echo And Stars,3,Nonfiction,38.32,1,14,0.6375149751839808,High,Mid
+Hollow Voice,4,Food And Drink,4.26,0,7,0.054595242170118,Low,High
+Old Echo At Midnight,4,Philosophy,9.66,1,16,0.1470135204518227,Low,High
+The Dream And Other Stories,5,Horror,3.88,1,10,0.0480917336984425,Low,High
+Silent Ocean In Winter,5,Travel,34.22,1,26,0.5673455416737977,Mid,High
+Ancient Dream,5,Childrens,30.05,1,3,0.4959780934451481,Mid,High
+Secret City Between Worlds,3,Mystery,19.93,1,13,0.3227793941468424,Mid,Mid
+Ancient Path At Dawn,2,Mystery,20.02,0,13,0.3243196987848708,Mid,Low
+Strange Star,3,Science Fiction,2.96,1,21,0.0323463973985966,Low,Mid
+Secret Road At Dawn,4,Thriller,22.86,1,25,0.3729248673626562,Mid,High
+Ancient Tower And The Sea,3,Science,31.78,1,20,0.5255861714872497,Mid,Mid
+Night House,4,Parenting,3.75,0,15,0.0458668492212904,Low,High
+Strange Mirror In Bloom,4,Psychology,17.56,1,18,0.2822180386787609,Mid,High
+Bright Desert,1,Psychology,27.29,1,18,0.4487420845456101,Mid,Low
+Little Garden And Stars,5,Thriller,2.7,1,25,0.0278966284442923,Low,High
+A Desert And Other Stories,3,Classics,5.69,0,4,0.0790689714187917,Low,Mid
+Dark Forest,3,Business,24.6,1,2,0.4027040903645388,Mid,Mid
+Last Clock,5,Business,19.73,1,2,0.3193564949512237,Mid,High
+Last Mountain Of Lies,3,Poetry,17.55,1,17,0.28204689371898,Mid,Mid
+Long Son At War,3,Fantasy,46.35,1,6,0.7749443778880712,High,Mid
+Bright Mirror In Winter,4,Philosophy,7.74,1,16,0.1141536881738832,Low,High
+Old Son And The Sea,4,Travel,24.39,0,26,0.3991100462091392,Mid,High
+Ancient Fire In The Dark,3,Self Help,13.72,1,22,0.2164983741228821,Low,Mid
+New Heart In Bloom,4,,3.27,1,28,0.0376518911518055,Low,High
+Dark Soul,2,Fantasy,9.84,0,6,0.1500941297278795,Low,Low
+Broken Ocean And Stars,4,Health,1.3,1,8,0.0039363340749614,Low,High
+Bright Dream,3,Young Adult,12.33,0,27,0.1927092247133322,Low,Mid
+Burning River,5,Romance,6.29,0,19,0.0893376690056477,Low,High
+New Mirror Of Shadows,2,Nonfiction,9.81,1,14,0.1495806948485367,Low,Low
+Hollow Mountain At War,3,Science Fiction,13.35,1,21,0.2101660106109875,Low,Mid
+Wild Clock Of The North,3,Music,13.9,1,12,0.2195789833989389,Low,Mid
+Ancient Mind,2,Science Fiction,7.22,1,21,0.1052541502652746,Low,Low
+Long Son Of The North,3,Business,7.18,0,2,0.1045695704261509,Low,Mid
+Strange Mountain Between Worlds,2,Fantasy,8.64,1,6,0.1295567345541674,Low,Low
+Day King Of Destiny,4,Music,56.64,1,12,0.9510525415026528,High,High
+Strange Bridge Beyond The Veil,5,Business,3.63,1,2,0.0438131097039192,Low,High
+Night Shadow In Winter,5,Travel,12.35,1,26,0.193051514632894,Low,High
+Old City Of Lies,3,Romance,27.6,0,19,0.4540475782988192,Mid,Mid
+Secret City,5,,3.88,1,28,0.0480917336984425,Low,High
+Hollow River,3,Health,31.36,1,8,0.5183980831764504,Mid,Mid
+Burning Bridge,5,Mystery,12.54,1,13,0.1963032688687318,Low,High
+Dark Path Beyond The Veil,4,Self Help,27.26,1,22,0.4482286496662674,Mid,High
+Long Ghost At Dawn,4,Parenting,14.24,1,15,0.2253979120314907,Low,High
+Dark Garden In The Dark,4,Sequential Art,17.1,1,23,0.274345370528838,Mid,High
+Long City,4,Parenting,22.99,1,15,0.3751497518398083,Mid,High
+Big Bridge Of Truth,4,,14.3,0,28,0.2264247817901763,Low,High
+Strange King,5,Psychology,22.16,1,18,0.3609447201779908,Mid,High
+Ancient Island At Midnight,4,Poetry,9.37,1,17,0.1420503166181756,Low,High
+Hidden Mountain,5,Mystery,3.69,0,13,0.0448399794626048,Low,High
+Silent Door,2,Sport,8.87,1,24,0.1334930686291288,Low,Low
+Silent Road And Stars,3,Mystery,31.3,1,13,0.5173712134177648,Mid,Mid
+New World At Midnight,4,Parenting,39.29,0,15,0.6541160362827315,High,High
+Hollow Storm Of Destiny,1,Childrens,19.73,1,3,0.3193564949512237,Mid,Low
+Hidden Light,1,Philosophy,33.92,1,16,0.5622111928803697,Mid,Low
+Wild Queen Of Shadows,1,Sequential Art,19.84,1,23,0.321239089508814,Mid,Low
+Hollow Storm Under Glass,3,Sport,1.08,1,24,0.0001711449597809,Low,Mid
+Old Fire Of The Ages,4,Childrens,7.54,1,3,0.1107307889782645,Low,High
+Old Tower Of The Ages,5,Biography,43.99,1,1,0.7345541673797708,High,High
+Lost Clock,4,Poetry,13.69,1,17,0.2159849392435393,Low,High
+Frozen Son And The Sea,4,Sport,16.15,1,24,0.2580865993496491,Mid,High
+Night City In Winter,4,Biography,19.95,1,1,0.3231216840664043,Mid,High
+Burning Ghost,5,Humor,13.74,1,11,0.2168406640424439,Low,High
+Strange Ghost In The Dark,5,Sequential Art,27.72,1,23,0.4561013178161903,Mid,High
+Silent World,5,Science Fiction,6.84,1,21,0.0987506417935991,Low,High
+Secret Window At Midnight,4,Classics,3.81,1,4,0.046893718979976,Low,High
+Long Sky At Dawn,3,Science Fiction,4.87,1,21,0.065035084716755,Low,Mid
+Secret Heart And Stars,4,Self Help,5.41,1,22,0.0742769125449255,Low,High
+Glass Heart Of Destiny,5,Classics,12.7,1,4,0.1990415882252267,Low,High
+Glass House And Stars,4,Psychology,27.25,0,18,0.4480575047064865,Mid,High
+Glass Sky Of Shadows,3,Food And Drink,8.28,1,7,0.1233955160020537,Low,Mid
+Blue Fire Beyond The Veil,5,Horror,25.81,0,10,0.4234126304980318,Mid,High
+Red Ghost Between Worlds,3,Crime,38.08,1,5,0.6334074961492384,High,Mid
+Glass Storm At War,4,Science Fiction,11.04,1,21,0.1706315249015916,Low,High
+Bright Storm,3,Fantasy,5.76,0,6,0.0802669861372582,Low,Mid
+Red Ghost Of Destiny,2,Travel,59.5,1,26,1.0,High,Low
+The Gate And Stars,5,Romance,4.06,1,19,0.0511723429744993,Low,High
+Ancient House Of Shadows,5,Sport,14.96,0,24,0.237720349135718,Low,High
+Day Garden And Stars,5,Romance,11.26,1,19,0.1743967140167722,Low,High
+Secret King,4,Science,48.7,0,20,0.8151634434365909,High,High
+Wild Path,4,Young Adult,21.47,1,27,0.3491357179531063,Mid,High
+Little Door Beyond The Veil,4,Parenting,31.09,1,15,0.5137771692623653,Mid,High
+Bright Light,4,Thriller,1.79,0,25,0.0123224371042272,Low,High
+Red Son Under Glass,1,Childrens,7.84,1,3,0.1158651377716926,Low,Low
+Bright Mountain Under Glass,4,Biography,1.16,1,1,0.0015403046380284,Low,High
+Old Star Of The North,4,Biography,9.3,1,1,0.1408523018997091,Low,High
+Red River And Other Stories,4,Horror,31.35,1,10,0.5182269382166695,Mid,High
+Ancient Dream Of The Ages,5,Psychology,9.39,0,18,0.1423926065377375,Low,High
+Hidden Door,5,Biography,14.72,1,1,0.2336128701009756,Low,High
+The Forest,5,Sport,8.48,1,24,0.1268184151976724,Low,High
+New Gate At Midnight,5,Psychology,3.63,0,18,0.0438131097039192,Low,High
+Night Desert,4,Food And Drink,28.0,0,7,0.4608933766900565,Mid,High
+Little Desert Of The Ages,3,,50.12,0,28,0.8394660277254835,High,Mid
+New Forest,4,Fantasy,21.59,1,6,0.3511894574704775,Mid,High
+Golden Road,3,Childrens,13.96,1,3,0.2206058531576245,Low,Mid
+Wild Soul Of Shadows,3,Art,1.67,1,0,0.010268697586856,Low,Mid
+Bright Gate Under Glass,4,Music,10.61,1,12,0.1632722916310114,Low,High
+Hollow Mind Between Worlds,4,Psychology,34.72,1,18,0.5759027896628445,Mid,High
+Ancient Storm,2,Health,11.79,1,8,0.1834673968851617,Low,Low
+Old Garden,4,Travel,59.05,1,26,0.992298476809858,High,High
+Big Gate Under Glass,4,Mystery,29.28,1,13,0.4827999315420161,Mid,High
+Ancient Island Of Lies,4,Food And Drink,14.02,1,7,0.2216327229163101,Low,High
+Night Garden Under Glass,3,Horror,13.8,1,10,0.2178675338011296,Low,Mid
+Blue Ocean,4,Crime,13.92,1,5,0.2199212733185008,Low,High
+Night Son And Other Stories,3,Nonfiction,23.79,1,14,0.3888413486222831,Mid,Mid
+Last Mirror,3,Romance,39.01,1,19,0.6493239774088653,High,Mid
+Strange World In Winter,5,Business,29.52,1,2,0.4869074105767585,Mid,High
+Ancient Heart At War,1,Crime,16.65,1,5,0.2666438473386959,Mid,Low
+Last Ocean Between Worlds,5,Psychology,10.89,1,18,0.1680643505048776,Low,High
+Wild Echo Between Worlds,3,Childrens,27.88,1,3,0.4588396371726853,Mid,Mid
+Red Garden,2,Mystery,24.44,1,13,0.3999657710080438,Mid,Low
+The Fire In Winter,3,Business,26.78,1,2,0.4400136915967825,Mid,Mid
+Last Shadow At War,1,Fantasy,55.44,1,6,0.9305151463289406,High,Low
+Blue Clock Of The Ages,4,Art,3.68,0,0,0.0446688345028239,Low,High
+Night Mind At Midnight,2,Thriller,14.04,1,25,0.221975012835872,Low,Low
+A Star,3,Parenting,25.65,1,15,0.4206743111415369,Mid,Mid
+Day King Of The Ages,1,Horror,15.18,1,10,0.2414855382508985,Mid,Low
+Broken House Of Shadows,4,Historical Fiction,17.66,0,9,0.2839294882765703,Mid,High
+Last Road At War,3,Self Help,41.6,1,22,0.6936505219921274,High,Mid
+The Soul,3,Biography,34.58,1,1,0.5735067602259113,Mid,Mid
+Strange Garden Between Worlds,3,Business,53.82,1,2,0.9027896628444292,High,Mid
+Dark World,5,Horror,8.98,1,10,0.1353756631867191,Low,High
+Ancient King Of The Ages,2,Science Fiction,7.37,1,21,0.1078213246619887,Low,Low
+The Sky,2,Mystery,12.63,1,13,0.1978435735067602,Low,Low
+New Road Of Destiny,2,Nonfiction,29.15,1,14,0.480575047064864,Mid,Low
+First Light,1,Childrens,3.06,0,3,0.0340578469964059,Low,Low
+Ancient Dream At Midnight,2,Childrens,27.31,0,3,0.449084374465172,Mid,Low
+Silent Son At War,4,Horror,10.34,1,10,0.1586513777169262,Low,High
+Big Mind Of Truth,1,Nonfiction,28.12,1,14,0.4629471162074278,Mid,Low
+Dark Dream Of Forgotten Times,2,Romance,22.7,1,19,0.3701865480061612,Mid,Low
+Red Shadow Between Worlds,4,Poetry,25.65,1,17,0.4206743111415369,Mid,High
+Burning Storm Between Worlds,1,Self Help,26.17,1,22,0.4295738490501455,Mid,Low
+Glass Shadow,5,Romance,45.53,1,19,0.7609104911860346,High,High
+Lost Ghost In The Dark,2,Self Help,9.14,1,22,0.1381139825432141,Low,Low
+Broken River,5,Science,3.55,1,20,0.0424439500256717,Low,High
+Red Tower Of Destiny,2,Travel,9.99,1,26,0.1526613041245935,Low,Low
+Long Fire Of Forgotten Times,4,Humor,18.14,0,11,0.2921444463460551,Mid,High
+New Garden,5,Horror,16.54,1,10,0.2647612527811056,Mid,High
+A Mind Of The Ages,2,Biography,9.44,1,1,0.1432483313366421,Low,Low
+New Road Of Shadows,4,Young Adult,20.38,1,27,0.3304809173369844,Mid,High
+Red Mountain Of Destiny,5,Self Help,21.29,1,22,0.3460551086770494,Mid,High
+Hollow Land,5,Nonfiction,12.14,1,14,0.1894574704774944,Low,High
+Dark Mountain Between Worlds,5,Young Adult,39.03,1,27,0.6496662673284272,High,High
+Red Tower And Stars,3,Travel,32.81,1,26,0.543214102344686,Mid,Mid
+Lost Star Of The North,5,Fantasy,13.19,1,6,0.2074276912544925,Low,High
+Red Door At Dawn,3,Science Fiction,2.25,1,21,0.0201951052541502,Low,Mid
+Long Shadow In Bloom,1,Music,32.14,1,12,0.5317473900393633,Mid,Low
+Night Mountain Of Lost Souls,3,,27.41,1,28,0.4507958240629814,Mid,Mid
+Glass Sky,4,Horror,32.48,1,10,0.5375663186719151,Mid,High
+Last Mountain,5,Fantasy,39.99,0,6,0.666096183467397,High,High
+Secret Dream,4,Historical Fiction,19.27,1,9,0.3114838268013007,Mid,High
+Bright Son Of The Ages,3,Historical Fiction,11.62,1,9,0.1805579325688858,Low,Mid
+Dark Echo Beyond The Veil,4,Health,13.5,0,8,0.2127331850077015,Low,High
+First Clock At Dawn,4,Parenting,31.46,1,15,0.5201095327742599,Mid,High
+Lost Voice And Stars,3,,32.29,1,28,0.5343145644360774,Mid,Mid
+Last House,4,,22.55,0,28,0.3676193736094472,Mid,High
+Blue Land At Midnight,4,Parenting,22.03,0,15,0.3587198357008386,Mid,High
+Long Son,4,Art,31.9,1,0,0.5276399110046209,Mid,High
+Glass Sky At Midnight,4,Science Fiction,24.93,1,21,0.4083518740373096,Mid,High
+A Path Of The Ages,5,Childrens,32.13,1,3,0.5315762450795825,Mid,High
+Little King,5,,28.17,0,28,0.4638028410063324,Mid,High
+First House,5,Romance,29.82,1,19,0.4920417593701866,Mid,High
+Day Mirror Under Glass,2,Science,33.79,1,20,0.5599863084032175,Mid,Low
+Broken Sky In Winter,2,Sport,30.24,1,24,0.4992298476809858,Mid,Low
+The Son,4,Sequential Art,10.91,1,23,0.1684066404244395,Low,High
+Long Soul,5,Philosophy,8.5,1,16,0.1271607051172343,Low,High
+Golden Mountain Of Destiny,5,Philosophy,33.54,1,16,0.5557076844086941,Mid,High
+Glass Mind Of The Ages,2,Poetry,24.73,1,17,0.404928974841691,Mid,Low
+Long Door,5,Mystery,32.1,1,13,0.5310628102002396,Mid,High
+The Door Of Forgotten Times,3,Fantasy,1.32,0,6,0.0042786239945233,Low,Mid
+Red Shadow,4,Crime,4.83,1,5,0.0643505048776313,Low,High
+Bright World Under Glass,3,Young Adult,12.84,1,27,0.2014376176621598,Low,Mid
+Silent Garden Of The North,5,Thriller,11.46,1,25,0.1778196132123909,Low,High
+Night River Of Lies,3,Sport,9.45,1,24,0.143419476296423,Low,Mid
+Bright Voice At Dawn,3,Self Help,6.2,1,22,0.0877973643676193,Low,Mid
+Hidden Bridge And Stars,4,Childrens,9.43,1,3,0.1430771863768612,Low,High
+Glass River In The Dark,5,Psychology,5.48,1,18,0.0754749272633921,Low,High
+Blue Shadow Under Glass,5,Historical Fiction,27.9,0,9,0.4591819270922471,Mid,High
+Frozen Soul And Other Stories,3,Sequential Art,28.93,0,23,0.4768098579496834,Mid,Mid
+New Sky,5,Historical Fiction,14.91,1,9,0.2368646243368133,Low,High
+Bright Mind And Other Stories,5,Mystery,30.7,1,13,0.5071025158309088,Mid,High
+Bright Ghost,5,Horror,21.39,0,10,0.3477665582748588,Mid,High
+Big Dream Between Worlds,4,Humor,30.45,1,11,0.5028238918363854,Mid,High
+Ancient Forest Of The Ages,2,Parenting,15.26,1,15,0.242854697929146,Mid,Low
+Old Island And Stars,5,Sequential Art,31.96,0,23,0.5286667807633065,Mid,High
+Night Ocean,2,Art,3.11,1,0,0.0349135717953106,Low,Low
+Little Ghost In The Dark,3,Young Adult,9.32,1,27,0.1411945918192709,Low,Mid
+Last Storm,4,Historical Fiction,8.45,1,9,0.1263049803183296,Low,High
+Golden River,5,Sequential Art,49.58,1,23,0.830224199897313,High,High
+Blue Storm At Dawn,2,Sequential Art,5.26,1,23,0.0717097381482115,Low,Low
+Secret Ocean,5,Mystery,5.67,0,13,0.0787266814992298,Low,High
+Golden Island Of Destiny,5,Romance,17.83,1,19,0.2868389525928461,Mid,High
+Hollow Mountain,4,Poetry,51.97,0,17,0.8711278452849563,High,High
+Big Soul Under Glass,4,Humor,15.82,1,11,0.2524388156768783,Mid,High
+Bright Soul,4,Mystery,18.0,1,13,0.289748416909122,Mid,High
+Broken Ghost At Midnight,5,Biography,23.72,1,1,0.3876433339038165,Mid,High
+First Fire,2,Travel,25.92,1,26,0.4252952250556222,Mid,Low
+Red Land And The Sea,3,Classics,46.53,1,4,0.778024987164128,High,Mid
